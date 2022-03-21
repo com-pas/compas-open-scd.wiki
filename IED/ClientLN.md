@@ -9,7 +9,7 @@ OpenSCD allows you to connect `ReportControl` via `ClientLN`. The starting point
 - Click on a **IED**
 - Click on **Add connection** button 
 - The `ClientLN` wizard open
-- On the right hand side you can select the `ReportControl` element(s) in the project
+- On the left hand side you can select the `ReportControl` element(s) in the project
 - On the right hand side you can see all logical node in the receiving IED (client).
 - All so-called client logical nodes - logical nodes allocated to `AccessPoint` are sorted be be on top.
 - `LN0` element are sorted to be at the bottom
