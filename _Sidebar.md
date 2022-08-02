@@ -32,6 +32,8 @@
 
 ### 6.3 [Update subscriber info in SCL](https://github.com/openscd/open-scd/wiki/Update-subscriber-info)
 
+### 6.4 [Edit Report Control Blocks](https://github.com/openscd/open-scd/wiki/Edit-Report-Control-Blocks)
+
 ### 6.4 [Subscribing](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
 
 ## 7. [DataTypeTemplates](https://github.com/openscd/open-scd/wiki/DataTypeTemplates)
