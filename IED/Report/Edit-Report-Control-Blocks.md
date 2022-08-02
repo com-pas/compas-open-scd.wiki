@@ -17,13 +17,13 @@ In OpenSCD `ReportControl` elements are configured using so-called wizards. Ther
    - `name`: The main identifier for the Report within the SCL. The name must be unique for all `ReportControl` element in the same parent element
    - `desc`: optional string that is describing the `ReportControl` element
    - `buffered`: whether the report control is buffered or not
-   - `rptID`: a unique identifier for the Report. If empty string the ID will be set to the report control block reference (path to the report control block in the data model)
+   - `rptID`: a unique identifier for the Report. If empty string the ID will be set to the Report Control Block reference (path to the Report Control Block in the data model)
    - `indexed`: Whether there can be multiple instances of the Report online. When connecting to a Report only one client can work with the Report at a time due to the TCP/IP type connection. Therefore you need to have multiple instances of the same Report in case more than on client wants to use the same Report
    - `max Clients`: This is the maximum of instances the IED has to instantiate at power-up. This field is reflecting the attribute `max` in the child element `RptEnabled`
    - `bufTime`: The minimum time in [ms] between two Report messages online
    - `intgPd`: The time in [ms] between two Report messages triggered periodically.
 
-To change any of the attributes you have to click on the _Save_ button of the wizard.
+To change any of the attributes you have to click on the **Save** button of the wizard.
 
 &nbsp;
 
@@ -31,7 +31,7 @@ To change any of the attributes you have to click on the _Save_ button of the wi
 
 <img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182178318-64a70504-0c15-4ddb-ac7e-ad7a1299b1f3.png">
 
-The wizard for Reports child element `TrgOps` (Trigger Options) allow do define how a Report is triggered one activated.
+The wizard for Reports child element `TrgOps` (Trigger Options) allow do define how a Report is triggered once activated.
 
 1. `dchg`: A report is send if any data in the data set is changed in the data model. E.g. the trip signal of a protection function changes from false to true
 2. `qchg`: A report is send if the quality of any of the data is changes. Quality is a bit string that allow to specify the current quality of information and also allow to have indicators on the quality reason. The quality information must be part of the data set otherwise this setting does nothing.
@@ -68,7 +68,7 @@ The wizard for Reports child element `OptFields` (optional Fields) allow do defi
 
 <img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182178064-c629d7f3-2bc5-464b-8069-88f0f8680d42.png">
 
-Each wizard represents one element in the SCL. To navigate between those click on the _more vert_ icon button on the upper left corner. The pop up menu show various choices.
+Each wizard represents one element in the SCL. To navigate between those click on the **more vert** icon button on the upper left corner. The pop up menu show various choices.
 
 1. Remove the `ReportControl` element including all its child elements: `TrgOps`, `OptFields` and `RptEnabled`.
    > NOTE: When the referenced `DataSet` element is referenced to this Report only than this is removes as well

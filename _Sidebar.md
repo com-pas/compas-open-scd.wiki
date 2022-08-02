@@ -26,13 +26,17 @@
 
 ## 6. [IED section](https://github.com/openscd/open-scd/wiki/IED)
 
-### 6.1 [Connect Report Control Blocks with ClientLN](https://github.com/openscd/open-scd/wiki/ClientLN)
+### 6.1 [Report](https://github.com/openscd/open-scd/wiki/Edit-Report-Basics)
+
+#### 6.1.1 [Create Report Control Blocks](https://github.com/openscd/open-scd/wiki/Create-Report-Control-Blocks)
+
+#### 6.1.2 [Edit Report Control Blocks](https://github.com/openscd/open-scd/wiki/Edit-Report-Control-Blocks)
+
+#### 6.1.3 [Connect Report Control Blocks with ClientLN](https://github.com/openscd/open-scd/wiki/ClientLN)
 
 ### 6.2 [Importing IEDs](https://github.com/openscd/open-scd/wiki/Import-IEDs)
 
 ### 6.3 [Update subscriber info in SCL](https://github.com/openscd/open-scd/wiki/Update-subscriber-info)
-
-### 6.4 [Edit Report Control Blocks](https://github.com/openscd/open-scd/wiki/Edit-Report-Control-Blocks)
 
 ### 6.4 [Subscribing](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
 
