@@ -26,7 +26,7 @@
 
 ## 6. [IED section](https://github.com/openscd/open-scd/wiki/IED)
 
-### 6.1 [Report](https://github.com/openscd/open-scd/wiki/Edit-Report-Basics)
+### 6.1 [Report](https://github.com/openscd/open-scd/wiki/Report-Basics)
 
 #### 6.1.1 [Create Report Control Blocks](https://github.com/openscd/open-scd/wiki/Create-Report-Control-Blocks)
 
