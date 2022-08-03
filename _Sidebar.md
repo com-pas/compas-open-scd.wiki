@@ -34,11 +34,17 @@
 
 #### 6.1.3 [Connect Report Control Blocks with ClientLN](https://github.com/openscd/open-scd/wiki/ClientLN)
 
+### 6.1 [GOOSE](https://github.com/openscd/open-scd/wiki/Generic-Substation-Event-Basics)
+
+#### 6.1.1 [Create GOOSE Control Blocks](https://github.com/openscd/open-scd/wiki/Create-GOOSE-Control-Blocks)
+
+#### 6.1.2 [Edit GOOSE Control Blocks](https://github.com/openscd/open-scd/wiki/Edit-GOOSE-Control-Blocks)
+
+### 6.4 [Subscribing](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
+
 ### 6.2 [Importing IEDs](https://github.com/openscd/open-scd/wiki/Import-IEDs)
 
 ### 6.3 [Update subscriber info in SCL](https://github.com/openscd/open-scd/wiki/Update-subscriber-info)
-
-### 6.4 [Subscribing](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
 
 ## 7. [DataTypeTemplates](https://github.com/openscd/open-scd/wiki/DataTypeTemplates)
 
