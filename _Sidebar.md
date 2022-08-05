@@ -40,11 +40,17 @@
 
 #### 6.2.2 [Edit GOOSE Control Blocks](https://github.com/openscd/open-scd/wiki/Edit-GOOSE-Control-Blocks)
 
-### 6.3 [Subscribing](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
+### 6.3 [Sampled Values](https://github.com/openscd/open-scd/wiki/Sampled-Values-Basics)
 
-### 6.4 [Importing IEDs](https://github.com/openscd/open-scd/wiki/Import-IEDs)
+#### 6.3.1 [Create Sampled Value Control Blocks](https://github.com/openscd/open-scd/wiki/Create-Sampled-Value-Control-Blocks)
 
-### 6.5 [Update subscriber info in SCL](https://github.com/openscd/open-scd/wiki/Update-subscriber-info)
+#### 6.3.2 [Edit Sampled Value Control Blocks](https://github.com/openscd/open-scd/wiki/Edit-Sampled-Value-Control-Blocks)
+
+### 6.4 [Subscribing](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
+
+### 6.5 [Importing IEDs](https://github.com/openscd/open-scd/wiki/Import-IEDs)
+
+### 6.6 [Update subscriber info in SCL](https://github.com/openscd/open-scd/wiki/Update-subscriber-info)
 
 ## 7. [DataTypeTemplates](https://github.com/openscd/open-scd/wiki/DataTypeTemplates)
 

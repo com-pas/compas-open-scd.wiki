@@ -35,7 +35,7 @@ This page contains a set of settings the server needs to have to be able to gene
 - `type`: Whether this control block is a `GOOSE` or `GSSE` type. The later one is deprecated!
 - `appID`: a unique identifier for the GOOSE.
 - `fixedOffs`: Allows to specify the type of encoding for the GOOSE. For more information see IEC 61850-8-1
-- `securityEnabled`: Whether the GOOSE is using encryption or/and is secured or non of the two.
+- `securityEnabled`: The type of security measures the GOOSE has: encryption or/and signature or non of the two.
 
 &nbsp;
 

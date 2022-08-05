@@ -6,7 +6,7 @@ The schema does restrict the allocation of the element:
 
 **Editing GOOSEs**
 
-In OpenSCD `GSEControl` elements are configured using so-called wizards. There are four wizards combined that allow editing of Reports
+In OpenSCD `GSEControl` elements are configured using so-called wizards. There are three wizards combined that allow editing of GOOSE
 
 <img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182388141-9818dc40-9d27-4fd1-bc24-a9f78b0f1304.png">
 
@@ -19,7 +19,7 @@ The wizard contains a set of setting allocated in the element `GSEControl`:
 - `type`: Whether this control block is a `GOOSE` or `GSSE` type. The later one is deprecated!
 - `appID`: a unique identifier for the GOOSE.
 - `fixedOffs`: Allows to specify the type of encoding for the GOOSE. For more information see IEC 61850-8-1
-- `securityEnabled`: Whether the GOOSE is using encryption or/and is secured or non of the two.
+- `securityEnabled`: The type of security measures the GOOSE has: encryption or/and signature or non of the two.
 
 To change any of the attributes you have to click on the **Save** button of the wizard.
 
