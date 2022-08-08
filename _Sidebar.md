@@ -87,3 +87,7 @@
 #### 7.3.9 [Logical node type child DO](https://github.com/openscd/open-scd/wiki/Logical-node-type-child-DO)
 
 ## 8. [Communication section](https://github.com/openscd/open-scd/wiki/Communication)
+
+## 9. [Functional naming](https://github.com/openscd/open-scd/wiki/Functional-Naming-Basics)
+
+### 9.1 [Manipulate function type elements with OpenSCD](https://github.com/openscd/open-scd/wiki/Function)
