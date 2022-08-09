@@ -52,41 +52,43 @@
 
 ### 6.6 [Update subscriber info in SCL](https://github.com/openscd/open-scd/wiki/Update-subscriber-info)
 
-## 7. [DataTypeTemplates](https://github.com/openscd/open-scd/wiki/DataTypeTemplates)
+## 7. [Communication section](https://github.com/openscd/open-scd/wiki/Communication-Basics)
 
-### 7.1 [Start from template](https://github.com/openscd/open-scd/wiki/Start-from-template)
+## 7.1 [Configure Subnetwork with OpenSC](https://github.com/openscd/open-scd/wiki/Subnetwork)
 
-#### 7.1.1 [Add LNodeType from template](https://github.com/openscd/open-scd/wiki/Add-LNodeType-from-templates)
+## 8. [DataTypeTemplates](https://github.com/openscd/open-scd/wiki/DataTypeTemplates)
 
-#### 7.1.2 [Add DOType from template](https://github.com/openscd/open-scd/wiki/Add-DOType-from-templates)
+### 8.1 [Start from template](https://github.com/openscd/open-scd/wiki/Start-from-template)
 
-#### 7.1.3 [Add DAType from template](https://github.com/openscd/open-scd/wiki/Add-DAType-from-templates)
+#### 8.1.1 [Add LNodeType from template](https://github.com/openscd/open-scd/wiki/Add-LNodeType-from-templates)
 
-#### 7.1.4 [Add EnumType from template](https://github.com/openscd/open-scd/wiki/Add-EnumType-from-templates)
+#### 8.1.2 [Add DOType from template](https://github.com/openscd/open-scd/wiki/Add-DOType-from-templates)
 
-### 7.2 [Start from scratch](https://github.com/openscd/open-scd/wiki/Start-from-scratch)
+#### 8.1.3 [Add DAType from template](https://github.com/openscd/open-scd/wiki/Add-DAType-from-templates)
 
-### 7.3 [Wizard pages in template editor](https://github.com/openscd/open-scd/wiki/All-template-editor-wizards)
+#### 8.1.4 [Add EnumType from template](https://github.com/openscd/open-scd/wiki/Add-EnumType-from-templates)
 
-#### 7.3.1 [Enumeration type](https://github.com/openscd/open-scd/wiki/Enumeration-EnumType)
+### 8.2 [Start from scratch](https://github.com/openscd/open-scd/wiki/Start-from-scratch)
 
-#### 7.3.2 [Enumeration Value](https://github.com/openscd/open-scd/wiki/Enumeration-EnumVal)
+### 8.3 [Wizard pages in template editor](https://github.com/openscd/open-scd/wiki/All-template-editor-wizards)
 
-#### 7.3.3 [Data Attribute type](https://github.com/openscd/open-scd/wiki/Data-attribute-type-DAType)
+#### 8.3.1 [Enumeration type](https://github.com/openscd/open-scd/wiki/Enumeration-EnumType)
 
-#### 7.3.4 [Data attribute BDA](https://github.com/openscd/open-scd/wiki/Data-attribute-type-child-BDA)
+#### 8.3.2 [Enumeration Value](https://github.com/openscd/open-scd/wiki/Enumeration-EnumVal)
 
-#### 7.3.5 [Data object type ](https://github.com/openscd/open-scd/wiki/Data-object-type-DOType)
+#### 8.3.3 [Data Attribute type](https://github.com/openscd/open-scd/wiki/Data-attribute-type-DAType)
 
-#### 7.3.6 [Data object child DA](https://github.com/openscd/open-scd/wiki/Data-object-type-child-DA)
+#### 8.3.4 [Data attribute BDA](https://github.com/openscd/open-scd/wiki/Data-attribute-type-child-BDA)
 
-#### 7.3.7 [Data object child SDO](https://github.com/openscd/open-scd/wiki/Data-object-type-child-SDO)
+#### 8.3.5 [Data object type ](https://github.com/openscd/open-scd/wiki/Data-object-type-DOType)
 
-#### 7.3.8 [logical node type](https://github.com/openscd/open-scd/wiki/Logical-node-type-LNodeType)
+#### 8.3.6 [Data object child DA](https://github.com/openscd/open-scd/wiki/Data-object-type-child-DA)
 
-#### 7.3.9 [Logical node type child DO](https://github.com/openscd/open-scd/wiki/Logical-node-type-child-DO)
+#### 8.3.7 [Data object child SDO](https://github.com/openscd/open-scd/wiki/Data-object-type-child-SDO)
 
-## 8. [Communication section](https://github.com/openscd/open-scd/wiki/Communication)
+#### 8.3.8 [logical node type](https://github.com/openscd/open-scd/wiki/Logical-node-type-LNodeType)
+
+#### 8.3.9 [Logical node type child DO](https://github.com/openscd/open-scd/wiki/Logical-node-type-child-DO)
 
 ## 9. [Functional naming](https://github.com/openscd/open-scd/wiki/Functional-Naming-Basics)
 
