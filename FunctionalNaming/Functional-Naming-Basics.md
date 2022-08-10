@@ -1,8 +1,8 @@
-Functional naming is a concept that allows to create a data model structure in a `SPECIFICATION` IED based on the function structure in the substation section. The function structure is constructed from four elements `Function`, `SubFunction`, `EqFunction` and `EqSubFunction` where `SubFunction` is a child of `Function` or `SubFunction` itself and `EqSubFunction` is a child of `EqFunction` or `EqSubFunction` itself.
+Functional naming is a concept that allows to create a data model structure in a IED based on the function structure in the substation section. The function structure is constructed from four elements `Function`, `SubFunction`, `EqFunction` and `EqSubFunction` where `SubFunction` is a child of `Function` or `SubFunction` itself and `EqSubFunction` is a child of `EqFunction` or `EqSubFunction` itself.
 
 `Function` as an element is used to add functional structure to non-equipment type process elements like `Substation`, `VoltageLevel`, `Bay`, `Line`, `Process` and others. `EqFunction` can be allocated in equipments as `PowerTransformer`, `ConductingEquipment`, `GeneralEquipment` and others.
 
-This type of structure allows the user of the SCL to group and organize logical node references in the `Substation` section. Let's assume one wants to specify a distance protection within bay 1 that in addition to that shall have a general trip one could either directly reference in the bay 1 as
+This type of structure allows the user of the SCL to group and organize [logical node references]() in the `Substation` section. Let's assume one wants to specify a distance protection within bay 1 that in addition to that shall have a general trip one could either directly reference in the bay 1 as
 
 ```xml
 

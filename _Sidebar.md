@@ -20,9 +20,21 @@
 
 ### 4.2 [XML editor](https://github.com/openscd/open-scd/wiki/XML-code-editor) - **pro mode**
 
-## 5. [Substation section](https://github.com/openscd/open-scd/wiki/Substation)
+## 5. [Substation section](https://github.com/openscd/open-scd/wiki/Substation-Basics)
 
-### 5.1 - [Guess substation structure](https://github.com/openscd/open-scd/wiki/Guess-substation-structure)
+## 5.1 [Substation element]()
+
+### 5.1.1 - [Guess substation structure](https://github.com/openscd/open-scd/wiki/Guess-substation-structure)
+
+## 5.2 [Voltage Level element](https://github.com/openscd/open-scd/wiki/Voltage-Level)
+
+## 5.3 [Bay element](https://github.com/openscd/open-scd/wiki/Bay)
+
+## 5.4 [Conducting Equipment element](https://github.com/openscd/open-scd/wiki/Conducting-Equipment)
+
+## 5.5 [Conducting Equipment element](https://github.com/openscd/open-scd/wiki/Power-Transformer)
+
+## 5.6 [Logical Node References (LNode)](https://github.com/openscd/open-scd/wiki/Logical-Node-Reference)
 
 ## 6. [IED section](https://github.com/openscd/open-scd/wiki/IED)
 
