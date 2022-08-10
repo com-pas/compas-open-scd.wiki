@@ -1,4 +1,4 @@
-The process step in the system configuration that is called `subscribing` does allow to connect data of an sending IED to inputs of an receiving IED. The sending data can either be stored in a control block - `ReportControl`, `GSEControl` or `SampledValueControl`, respectively or can be a reference to some data within the data model of the sending IED - for polling. The receiving IEDs input is modelled with the SCL element `ExtRef`. What we call subscription becomes nothing else than updating/creating `ExtRef` element in the receiving IED. The connection between the sending data and receiving input is made with the several attributes within the `ExtRef` element: something is not correct
+The process step in the system configuration that is called `subscribing` does allow to connect data of an sending IED to inputs of an receiving IED. The sending data can either be stored in a control block - `ReportControl`, `GSEControl` or `SampledValueControl`, respectively or can be a reference to some data within the data model of the sending IED - for polling. The receiving IEDs input is modelled with the SCL element `ExtRef`. What we call subscription becomes nothing more than updating/creating `ExtRef` element in the receiving IED. The connection between the sending data and receiving input is made with the several attributes within the `ExtRef` element: 
 
 - `iedName`: the name of the sending IED
 - `ldName`: the name of the logical device the sending data resides in
@@ -8,7 +8,7 @@ The process step in the system configuration that is called `subscribing` does a
 - `doName`: the path through the structure of data objects names the data resides in (e.g. `Pos` or `A.phsA` for a structured data object)
 - `daName`: the path through the structure of the data attribute names the data resides in (e.g. `stVal` for simple type of `cVal.mag.f` for complex types)
 
-For a connection to data send with `Report`, `GOOSE` or `SMV` (Sampled Values) and for projects Ed2 and higher some more attributes can be written:
+For a connection to send data with `Report`, `GOOSE` or `SMV` (Sampled Values) and for projects Ed2 and higher some more attributes can be written:
 
 - `srcLDInst`: the instance of the logical the sending control block resides in
 - `srcPrefix`: the prefix of the logical node the sending control bloc resides in
@@ -17,7 +17,7 @@ For a connection to data send with `Report`, `GOOSE` or `SMV` (Sampled Values) a
 - `srcCBName`: the name of the sending control block carrying the information
 - `serviceType`: either `GOOSE`, `Report` or `SMV` depending on the service sending the data
 
-> NOTE: Report's are rarely connected to receiving IED using the subscription process. OpenSCD does only support to subscribe `GOOSE` and `SMV` for the time being
+> NOTE: Reports are rarely connected to receiving IED using the subscription process. OpenSCD does only support to subscribe `GOOSE` and `SMV` for the time being
 
 OpenSCD will over three type of basic subscription plugins for `GOOSE` and three for `SMV`. They differ in the way/how(many) `ExtRef`s are created/updated.
 
@@ -153,7 +153,7 @@ Let's see an example for `GOOSE` further down. There is only one`ExtRef` represe
                 <LN prefix="someLN" lnClass="CILO" lnInst="1">
                     ...
                     <Inputs name="someDS">
-                        <ExtRef iedName="sendingIED" ldInst="CircuitBreaker" prefix="CB" lnClass="XCBR" lnInst="1" doName="Pos" daName="stVal" intAddr="someIntAddr" serviceType="GOOSE" srcLDInst="sendingLD" srcPrefix="" srcLNClass="LLN0" srcLNInst="" srcCBName="gooseCB"/>
+                        <ExtRef intAddr="someIntAddr" iedName="sendingIED" ldInst="CircuitBreaker" prefix="CB" lnClass="XCBR" lnInst="1" doName="Pos" daName="stVal" serviceType="GOOSE" srcLDInst="sendingLD" srcPrefix="" srcLNClass="LLN0" srcLNInst="" srcCBName="gooseCB"/>
                     </Inputs>
                 </LN>
                 ...
