@@ -20,9 +20,9 @@
 
 ### 4.2 [XML editor](https://github.com/openscd/open-scd/wiki/XML-code-editor) - **pro mode**
 
-## 5. [Substation section](https://github.com/openscd/open-scd/wiki/Substation-Basics)
+## 5. [Substation section](https://github.com/openscd/open-scd/wiki/Substation-Section-Basics)
 
-## 5.1 [Substation element]()
+## 5.1 [Substation element](https://github.com/openscd/open-scd/wiki/Substation)
 
 ### 5.1.1 - [Guess substation structure](https://github.com/openscd/open-scd/wiki/Guess-substation-structure)
 
