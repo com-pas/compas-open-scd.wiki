@@ -1,4 +1,4 @@
-This editor type plugin _Subscriber (SMV)_ allows to connect a complete sampled value message to a subscriber IED. This means in detail that the plugin does connect all the data within a sampled value control block - the so-called `FCDA` - to a sink IED.
+This editor plugin _Subscriber (SMV)_ allows to connect a complete sampled value message to a subscriber IED. This means in detail that the plugin connects all the data within a sampled value control block - the so-called `FCDA` - to a sink IED.
 
 > NOTE: For detail explanation what happens under the hood to the SCL file see [subscriber basics](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
 
@@ -12,7 +12,7 @@ This view shows all sampled value control blocks per IED on the left hand side a
 1. To subscribed to a not yet subscribed IED navigate to the _Available to subscribe_ list an click on the IED you want to subscribe to.
 2. To unsubscribe to a already subscribed IED navigate to the _Subscribed_ list and click in the IED you want to un-subscribe
 3. To fully subscribe a partially subscribed IED navigate to the _Partially subscribed_ list and click on the IED you want to fully subscribe to.
-   > NOTE: If a IED is partially subscribed this might be on purpose because an vendor of an IED maybe only be capable of working with partially subscribed information. Before you change that make sure this does not lead to export/import issues in a later process step.
+   > NOTE: If a IED is partially subscribed this might be on purpose because a vendor of an IED maybe only be capable of working with partially subscribed information. Before you change it make sure this does not lead to export/import issues in a later process step.
 4. To un-subscribe a partially subscribed IED you need to first make it fully subscribed (3) and then un-subscribe again (1)
 
 **Show subscribed Sampled Value(s) publisher for selected IED**
@@ -23,5 +23,5 @@ This view shows all IEDs in the project on the left hand side and on the right h
 1. To subscribed to a not yet subscribed sampled value control block navigate to the _Available to subscribe_ list an click on the sampled value control block you want to subscribe to the selected sink IED.
 2. To un-subscribe to a already subscribed sampled value control block navigate to the _Subscribed_ list and click in the sampled value control block you want to un-subscribe from the selected sink IED
 3. To fully subscribe a partially subscribed sampled value control block navigate to the _Partially subscribed_ list and click on the sampled value control block you want to fully subscribe to in the selected sink IED.
-   > NOTE: If a sampled value control block is partially subscribed to an IED this might be on purpose because an vendor of an IED maybe only be capable of working with partially subscribed information. Before you change that make sure this does not lead to export/import issues in a later process step.
+   > NOTE: If a sampled value control block is partially subscribed to an IED this might be on purpose because a vendor of an IED maybe only be capable of working with partially subscribed information. Before you change it make sure this does not lead to export/import issues in a later process step.
 4. To un-subscribe a partially subscribed sampled value control block you need to first make it fully subscribed (3) and then un-subscribe again (1)
