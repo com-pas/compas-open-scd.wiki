@@ -18,5 +18,5 @@
 | <img src="https://github.com/openscd/open-scd/assets/146732918/8945fb68-4702-4fe0-8830-e69fbf2b57c2" width="80" height="150"> | Circuit Breaker |
 | <img src="https://github.com/openscd/open-scd/assets/146732918/2901dcca-d877-4332-a1bb-b007b25712b9" width="80" height="150">| Disconnector |
 | <img src="https://github.com/openscd/open-scd/assets/146732918/8a85a1ac-1a3a-4f90-b90a-1a571a82095b" width="80" height="150"> | Earth Switch |
-| <img src="https://github.com/openscd/open-scd/assets/146732918/226ca6a2-4f43-4c9f-b05a-144315a8ef72" width="100" height="150"> | Edit ConnectedAP |
+| <img src="https://github.com/openscd/open-scd/assets/146732918/226ca6a2-4f43-4c9f-b05a-144315a8ef72" width="80" height="130"> | Edit ConnectedAP |
 
