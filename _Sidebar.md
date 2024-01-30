@@ -36,6 +36,8 @@
 
 ## 5.6 [Logical Node References (LNode)](https://github.com/openscd/open-scd/wiki/Logical-Node-Reference)
 
+## 5.7 [Move Button](https://github.com/openscd/open-scd/wiki/Move-Button-:-The-%22Move%22-Functionality-in-the-Substation-Plug%E2%80%90in)
+
 ## 6. [IED section](https://github.com/openscd/open-scd/wiki/IED)
 
 ### 6.1 [Report](https://github.com/openscd/open-scd/wiki/Report-Basics)
