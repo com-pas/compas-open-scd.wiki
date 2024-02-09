@@ -11,7 +11,7 @@ The substation section encompasses two variants of elements. The first variant, 
 - `Line` (not yet implemented)
 - `Process` (not yet implemented)
 
-the other type of elements we call function type elements or functional structure that consist of the following elements:
+The other type of elements is referred to as function-type elements or functional structure, and it includes the following elements:
 
 - [Function](https://github.com/openscd/open-scd/wiki/Function)
 - [SubFunction](https://github.com/openscd/open-scd/wiki/Function)
