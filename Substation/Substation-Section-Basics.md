@@ -1,4 +1,4 @@
-The so-called substation section does have two variants of element. The first one we will refer to as process type elements or process structure that allow to create the physically visible structure in the substation. This process structure consists of the elements:
+The substation section encompasses two variants of elements. The first variant, which we will denote as process-type elements or process structure, enables the creation of the physically visible structure within the substation. This process structure is comprised of the following elements:
 
 - [Substation](https://github.com/openscd/open-scd/wiki/Substation)
 - [Voltage Level](https://github.com/openscd/open-scd/wiki/Voltage-Level)
