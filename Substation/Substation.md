@@ -10,10 +10,10 @@ To create a new `Substation` element within the SCL root element
 - Chose if the [substation structure shall be created automatically](https://github.com/openscd/open-scd/wiki/Guess-substation-structure)
 - Click on **Add** to finalize the process.
 
-The create wizard allows to set
+The create wizard enables you to set the following parameters for the **Substation** element:
 
-- `name`: unique identified of the substation in the SCL root element
-- `desc`: human readable description
+- `name`: A unique identifier for the substation within the SCL root element.
+- `desc`: A human-readable description.
 
 **Edit Substation**
 
@@ -22,19 +22,20 @@ The create wizard allows to set
 To edit a `Substation` element:
 
 - Navigate to the **Substation** editor
-- Select the **Substation** you want to edit
+- Select the specific **Substation** you wish to edit
 - Click on the **edit** button
-- Make the changes and click **Save**
+- Make the necessary changes.
+- Click **Save** to apply the modifications. 
 
-The element `Substation` has two attributes
+The `Substation` element includes two attributes:
 
-- `name`: unique identified of the substation in the SCL root element
-- `desc`: human readable description
+- `name`: A unique identifier for the substation within the SCL root element.
+- `desc`: A human-readable description.
 
 **Remove Substation**
 
-To remove an existing `Substation` element within the SCL root element
+To remove an existing `Substation` element within the SCL root element:
 
 - Navigate to the **Substation** editor
-- Select the **Substation** you want to remove
+- Select the specific **Substation** you wish to remove.
 - Click on the **delete** button
