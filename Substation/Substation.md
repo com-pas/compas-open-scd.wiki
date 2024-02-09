@@ -5,10 +5,10 @@
 To create a new `Substation` element within the SCL root element
 
 - Navigate to the **Substation** editor
-- Click on the **Add mode** button on the upper right of the editor pane
+- Click on the **Add mode** button located in the upper right corner of the editor pane.
 - Fill in all required value
 - Chose if the [substation structure shall be created automatically](https://github.com/openscd/open-scd/wiki/Guess-substation-structure)
-- Click on **Add**
+- Click on **Add** to finalize the process.
 
 The create wizard allows to set
 
