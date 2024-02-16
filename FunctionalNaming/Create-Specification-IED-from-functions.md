@@ -1,45 +1,46 @@
-As a user of the IEC 61850 I can formulate some of the WHAT I want in the SCL files during specification phase. Very common things to specify are:
+As an IEC 61850 user, I can formulate some of the WHAT I want in the SCL files during specification phase. Common specifications include:
 
-- substation structure
-- single line diagram
-- structure of the data I want to have (DataTypeTemplates)
-- allocation of the logical node classes to substation elements (e.g. bay 1 shall have overcurrent protection `PTOC`)
+- Substation structure
+- Single-line diagram
+- Data structure requirements (DataTypeTemplates)
+- Allocation of the logical node classes to substation elements (e.g. assigning overcurrent protection `PTOC` to bay 1)
 
-All of this can be done using the `Substation` section and the `DataTypeTemplate` section. Some user even want to be more specific in their specification and want in addition specify:
+All of these can be achieved using the `Substation` section and the `DataTypeTemplate` section. Some users may desire additional specificity in their specification, such as:
 
-- allocation of logical nodes to IEDs (e.g. main 1 has distance protection PDIS and main 2 has overcurrent protection PTOC)
-- the capability of the IED (e.g. how many GOOSE does it need to subscribe or how many reports can be activated at the same time)
+- Allocating logical nodes to IEDs (e.g. specifying that main 1 has distance protection 'PDIS' and main 2 has overcurrent protection 'PTOC')
+- Defining the capabilities of the IED (e.g. indicating how many GOOSE messages it needs to subscribe to or specifying the maximum number of simultaneously activated reports).
 
-That can only be done in the `IED` element in the SCL. The construction of such a co-called `SPECIFICATION` IED can be done either by hand or though a transformation algorithm based on the function structure in the substation section.
+These detailed specifications can only be implemented within the `IED` element in the SCL. Constructing such a co-called `SPECIFICATION` IED can be accomplished either manually or through a transformation algorithm based on the functional structure in the substation section.
 
 **Automated SPECIFICATION IED creation**
 
 <img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183670442-f61a3135-77e2-423a-9754-650907d6c9e2.png">
 
-The basic idea behind this algorithm is that function type elements are used to structure logical nodes in the substation section and logical devices in their essence to the same in the IED section. As they are different in structure we need some transformation rules:
+The fundamental concept behind this algorithm is to structure logical nodes in the substation section using function type elements, while logical devices essentially serve the same purpose in the IED section. Since they have different structures, we need specific transformation rules:
 
-1. Logical devices can have only one parent the `Server` function can have multiple parents. This means that multiple functions with the same name might exist in the substation structure e.g. Circuit_Breaker that is potentially in every bay once. To deal with that the logical name can be constructed from the parent names in addition to the function name. The algorithm takes as many parents onto account as it need for a globally unique logical device name
-2. If a function or sub-function has only one logical node no new logical device is created but the function/sub-function name is written to the logical nodes `prefix` attribute
-3. There must be at least one logical node of the `lnClass = LLN0` in the logical device. A transformation without such a logical node in the `DataTypeTemplates` is not possible. If there are multiple defined one has to be selected.
 
-!!! The input for the automated IED creation is the function structure in the substation thus make sure the SCL file has:
+1. Logical devices can only have one parent, whereas the `Server` function can have multiple parents. This means that multiple functions with the same name might exist in the substation structure (e.g. Circuit_Breaker, potentially exists once in every bay). To handle this, the logical name can be constructed from the parent names in addition to the function name. The algorithm takes into account as many parents as necessary to ensure a globally unique logical device name.
+2. If a function or sub-function has only one logical node, no new logical device is created. Instead, the function/sub-function name is written to the logical node's `prefix` attribute.
+3. At least one logical node of the `lnClass = LLN0` must exist in the logical device. A transformation without such a logical node in the `DataTypeTemplates` is not possible. If multiple `LLN0` nodes are defined, one must be selected.
+
+!!! The input for the automated IED creation is the function structure in the substation, so ensure that the SCL file contains:
 
 - [existing function(s) in the Substation section](https://github.com/openscd/open-scd/wiki/Function)
 
-To use this automated specification IED creation
+To utilize the automated specification IED creation:
 
-- activate menu plugin **Create Virtual IED** is activated. (See TODO)
-- open **Menu** and click on **Create Virtual IED**
-- make sure to fill in
-  - `manufacturer`: this is not the real manufacturer but a tag for the entity that is doing the specification
-  - `desc`: allows you differentiate multiple `SPECIFICATION` IED in the file
-  - `AccessPoint name`: must be specified for schema validity and is replaced with the real access point name in a later stage
-  - select at least one logical node
-- do not forget to press **Save**
+- Ensure the menu plugin **Create Virtual IED** is activated. (See TODO)
+- Open the **Menu** and click on **Create Virtual IED**
+- Fill in the following details:
+  - `manufacturer`: This is not the actual manufacturer but a tag for the entity conducting the specification.
+  - `desc`: Allows differentiation of multiple `SPECIFICATION` IEDs in the file.
+  - `AccessPoint name`: Must be specified for schema validity and is replaced with the real access point name at a later stage.
+  - select at least one logical node.
+- Don't forget to press **Save**.
 
-> NOTE: The name of the logical device is shown above the LLN0 selection field. It is a globally unique logical device name based of the function structure in the substation section.
+> NOTE: The name of the logical device is displayed above the LLN0 selection field. It is a globally unique logical device name based on the function structure in the substation section.
 
-Below you can see a example project for a typical function structure specified. You can load this into OpenSCD and see the outcome of the transformation yourself. Happy testing :)
+Below is an example project for a typical function structure specification. You can load this into OpenSCD and observe the outcome of the transformation yourself. Happy testing :)
 
 ```xml
 <Substation xmlns="http://www.iec.ch/61850/2003/SCL" name="AA1">
