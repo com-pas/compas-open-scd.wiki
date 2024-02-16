@@ -1,12 +1,11 @@
-The configuration of Reports or to be more precise Report Control Blocks is done on the SCL element `ReportControl`, its child elements `TrgOpts`. `OptFields` and `RptEnabled` and its referenced `DataSet` element.
-The schema does restrict the allocation of the element:
+The configuration of Reports, or more precisely Report Control Blocks, is done on the SCL element `ReportControl`, along with its child elements `TrgOpts`. `OptFields` and `RptEnabled`, as well as its referenced `DataSet` element. The schema imposes restrictions on the allocation of these element:
 
-1. `ReportControl` must reside in the `LN0` or `LN` element
-2. `ReportControl` and its referenced `DataSet` must have the same parent
+1. `ReportControl` must be located in either the `LN0` or `LN` element.
+2. Both `ReportControl` and its referenced `DataSet` must share the same parent.
 
 **Editing Report**
 
-In OpenSCD `ReportControl` elements are configured using so-called wizards. There are four wizards combined that allow editing of Reports
+When it comes to editing Reports in OpenSCD, the configuration of ReportControl elements is facilitated through what is referred to as wizards. Four combined wizards are available to enable the editing of Reports.
 
 <img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182157943-1d633d14-ec6d-4660-b4f6-2035af2b3279.png">
 
