@@ -1,12 +1,14 @@
-The `Communication` section in a SCL file allows to specify the network, its access points as well as the configuration of each of the access points.
+The `Communication` section within an SCL file allows for the specification of the network, its access points, and the configuration of each access point.
 
-It has as children at least one `SubNetwork`. It can be configured through the child element `BitRate`. Each `SubNetwork` can have multiple `ConnectedAP` elements, which are pointers to IEDs `AccessPoint` - attributes `iedName` and `apName`. Each `ConnectedAP` has one `Address` element and that has as many `P` elements as there are settings for this particular access point. A `P` element is structured as followed:
+It includes at least one `SubNetwork` as its child element, which can be configured through the child element `BitRate`. Each `SubNetwork` can have multiple `ConnectedAP` elements, which serve as pointers to IEDs `AccessPoint`s, defined by attributes `iedName` and `apName`. Each `ConnectedAP` id associated with one `Address` element, and within it, there are `P` elements corresponding to the settings for that particular access point. 
+
+A `P` element is structured as follows:
 
 ```xml
 <P type="IP">192.168.210.122</P>
 ```
 
-The `type` attribute defines the setting type and the inner text (here 192.168.210.122) of the element defines the setting value. There are various other optional setting types defined and OpenSCD supports to set those:
+Here, the `type` attribute defines the setting type, and the inner text (here 192.168.210.122) of the element defines the setting value. OpenSCD supports various other optional setting types for configuration:
 
 - IP
 - IP-SUBNET
@@ -70,7 +72,7 @@ A very typical `Communication` section might look like this:
 </SubNetwork>
 ```
 
-> NOTE: in addition to the namespace `xmlns="http://www.iec.ch/61850/2003/SCL"` SCL files can have `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"` as well that allows to faster parse a SCL file for communication type configuration. A `P` type element that can look like this:
+> NOTE: in addition to the namespace `xmlns="http://www.iec.ch/61850/2003/SCL"` SCL files can also include `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`. This inclusion facilitates faster parsing of an SCL file for communication type configuration. An example of a `P` type element is provided below:
 
 ```xml
 <P xsi:type="tP_IP" type="IP">192.168.210.122</P>
