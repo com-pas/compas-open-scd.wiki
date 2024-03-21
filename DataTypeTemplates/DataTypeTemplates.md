@@ -1,23 +1,22 @@
-All top-down projects start here. You can define your data model in a green field approach with the **Template editor** of OpenSCD. If you are looking at this section of the wiki your job is probably the definition of a data model. For most users this means the transition of an existing signal list to IEC&#8239;61850 data model references.
+All top-down projects start here. The **Template editor** of OpenSCD allows you to define your data model using a greenfield approach. If you are looking at this section of the wiki, your task likely involves defining a data model. For most users, this entails transitioning an existing signal list to IEC 61850 data model references.
 
-The difference between a signal list and the data model defined in the IEC&#8239;61850 is, that the data model is hierarchically structured into the following levels:
+The difference between a signal list and the data model defined in the IEC 61850 lies in the hierarchical structure:
 
 1. Logical node
 2. Data object
 3. Data attribute
 4. (Enumeration)
 
-This hierarchical structure can be defined in the `DataTypeTemplates` section of a SCL file by defining and referencing four elements `LNodeType`, `DOType`, `DAType` and `EnumType`. One builds upon the other. In other terms, if you want ot define a `LNodeType` or lets say a LLN0 logical node class you need already some defined `DOType`s and for those you need already some `DAType`s and for some of those - ENx - you also need some `EnumType`s.
+This hierarchical structure is defined in the `DataTypeTemplates` section of an SCL file, where you define and reference four elements: `LNodeType`, `DOType`, `DAType` and `EnumType`. Each element builds upon the other. Essentially, to define a `LNodeType`, or, for example, an LLN0 logical node class, you must already have some defined `DOType`s, which in turn require defined `DAType`s, and for some of those (ENx), you also need some `EnumType`s.
 
-This is why this process is so hard for beginners to wrap their mind around. To help users that are not so experienced with this part of the standard as well as others that you need to know, e.g. 7-4, 7-3, 8-1, OpenSCD offers so-called templates.
+This complexity can be challenging for beginners to grasp. To assist users, especially those unfamiliar with this aspect of the standard, such as 7-4, 7-3, 8-1, OpenSCD offers templates, which serve as a pre-defined data model. These templates include a wide range of logical node classes with proper references to `DOType`, `DAType` and `EnumType`.
 
-The template database is nothing else than a pre-define data model. Here a lot and a growing number of logical node classes are defined with its proper references to `DOType`, `DAType` and `EnumType`.
+You can check if OpenSCD has a template for a required logical node class in the **Add LNodeType** wizard (under Pre-defined lnClasses from templates). For more details, please refer to [start from templates](https://github.com/openscd/open-scd/wiki/Start-from-template).
 
-You can see, if OpenSCD does have a template for a logical node class you need in the **Add LNodeType** wizard (_Pre-defined lnClasses from templates_). For more detail please refer to [start from templates](https://github.com/openscd/open-scd/wiki/Start-from-template)
 
-If this option is disabled you have to start the precess [from scratch](https://github.com/openscd/open-scd/wiki/Start-from-scratch)
+If this option is disabled, you will need to start the precess [from scratch](https://github.com/openscd/open-scd/wiki/Start-from-scratch)
 
-In addition to that you can read/manipulate any element and their attributes using the wizards for
+Additionally, you can read/manipulate any element and their attributes using the wizards provided.
 
 - [LNodeType](https://github.com/openscd/open-scd/wiki/Logical-node-type-LNodeType)
 - [DO](https://github.com/openscd/open-scd/wiki/Logical-node-type-child-DO)
