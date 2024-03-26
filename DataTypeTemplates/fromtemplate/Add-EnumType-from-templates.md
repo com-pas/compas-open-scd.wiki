@@ -1,12 +1,12 @@
-As an example this page shows you how to import `EnumType` from the templates database.
+As an example, this page shows how to import an `EnumType` from the templates database.
 
-1. Open **Template editor**
-2. Click the **Add EnumType** button
-3. Select *BehaviourModeKind* from **values**
-4. Don't forget the **id** field
-6. Click on **Save**
+1. Open the **Template editor**.
+2. Click the **Add EnumType** button.
+3. Select *BehaviourModeKind* from the **values**.
+4. Don't forget the **id** field.
+5. Click on **Save**.
 
-The templates database contains all enumerations from 7-4, 7-3. This is the list currently added:
+The templates database contains all enumerations from 7-4 and 7-3. Currently, the following list is included:
 
 `IEC 61850-7-4`
  - CtlModelKind
