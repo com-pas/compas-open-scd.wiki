@@ -8,7 +8,7 @@ As an example, this page shows how to import an `EnumType` from the templates da
 
 The templates database contains all enumerations from 7-4 and 7-3. Currently, the following list is included:
 
-`IEC 61850-7-4`
+`IEC 61850-7-3`
  - CtlModelKind
  - OriginatorCategoryKind
  - MultiplierKind
