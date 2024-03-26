@@ -6,6 +6,6 @@ As an example, this page shows how to import a `LNodeType` `CSWI` from the templ
 4. Don't forget the **id** field.
 5. Click on **Save**.
 
-OpenSCD automatically imports all elements required for a valid definition of a `LNodeType` `CSWI`. When you do this action with an empty project, your result should look like this:
+OpenSCD automatically imports all elements required for a valid definition of a `LNodeType` `CSWI`. When you perform this action with an empty project, your result should resemble the following:
 
 ![grafik](https://user-images.githubusercontent.com/66802940/133465609-18195262-31b3-4fae-a514-88a721b30dfb.png)
