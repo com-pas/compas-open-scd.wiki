@@ -1,4 +1,4 @@
-The **template editor** allows you to create the elements that combined is the data model. To do this job there are 10 wizards pages for each of the elements you can find in the `DataTypeTemplates` section.
+The **template editor** provides you with the tools to create the elements that collectively form the data model. To accomplish this task, there are 10 wizard pages, each dedicated to one of the elements found in the `DataTypeTemplates` section.
 
 - [EnumType](https://github.com/openscd/open-scd/wiki/Enumeration-EnumType)
 - [EnumVal](https://github.com/openscd/open-scd/wiki/Enumeration-EnumVal)
