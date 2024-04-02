@@ -1,41 +1,40 @@
+With OpenSCD, you have the option to either add enumerations that are defined in the standard or create your own user-defined `EnumType`.
 
-With OpenSCD you can either add enumerations that are defined in the standard, or create your own user-defined `EnumType`. 
-
-> **NOTE**: In most cases enumeration defined in IEC&#8239;61850&#x2011;7&#x2011;4 and IEC&#8239;61850&#x2011;7&#x2011;3 are sufficient enough. It is recommended to use those where ever possible.
+> **NOTE**: In most cases, enumerations defined in IEC 61850-7-4 and IEC 61850-7-3 are sufficient. It is recommended to use those wherever possible.
 
 <img align="right" src="https://user-images.githubusercontent.com/66802940/132067945-0039b2be-7ad6-4834-a2a6-ac83cd3faa3d.png" alt="alt text" width="250">
 
 **Add EnumType**
 
-1. Navigate to the `EnumType` list and click on **Add EnumType**
-2. Select the in the **values** field the `EnumType` you want to add
+1. Navigate to the `EnumType` list and click on **Add EnumType**.
+2. Select the desired `EnumType` from the options available in the **values** field.
 
-*Settings*: 
-1. **id***: make sure that id is unique in the whole project. 
-2. **desc**: user-defined description field
-
+*Settings*:
+1. **id**: Ensure that the id is unique throughout the entire project.
+2. **desc**: User-defined description field.
 
 *From IEC 61850*
 
-OpenSCD templates contains all enumerations from IEC&#8239;61850&#x2011;7&#x2011;4 and IEC&#8239;61850&#x2011;7&#x2011;3. The correct `EnumType` with all possible `EnumVal` child elements are added to the project. 
+OpenSCD templates contain all enumerations from IEC 61850-7-4 and IEC 61850-7-3. The correct `EnumType` with all possible `EnumVal` child elements are added to the project.
 
-*User-defined* 
+*User-defined*
 
-Do defined a user-defined from scratch open **Add EnumType** wizard and make sure to NOT select the value. Be careful with this option as this add a blanc `EnumType`.
+To define a user-defined `EnumType` from scratch, open the **Add EnumType** wizard and make sure not to select a value. Exercise caution with this option as it adds a blank `EnumType`.
 
 &nbsp;
 
 <img align="right" src="https://user-images.githubusercontent.com/66802940/132069240-5b7cf7ba-15ea-49d0-8bbf-a48027c3252b.png" alt="alt text" width="250">
 
-**Edit EnumType**
+**Editing EnumType:**
 
-1. Vavigate to the `EnumType` list in the **Template editor** and click on the `EnumType` you want to edit 
+1. Navigate to the `EnumType` list within the **Template editor** and select the desired `EnumType` for editing.
 
 *Settings*:
 
-1. **id***: make sure that id is unique in the whole project. 
-2. **desc**: user-defined description field
-3. List of all child `EnumVal` with its `ord` attribute and its inner text.
+1. **id**: Ensure the id is unique throughout the entire project.
+2. **desc**: User-defined description field.
+3. List of all child `EnumVal` elements with their respective `ord` attributes and inner text.
+
 
 *Example*:
 ```
@@ -50,14 +49,12 @@ Do defined a user-defined from scratch open **Add EnumType** wizard and make sur
 
 &nbsp;
 
-**Remove EnumType**
 
-1. Open the `EnumType` you want to remove  **Edit EnumType** 
-2. Click on **Remove** button
+**Removing EnumType:**
 
-> **WARNING**: OpenSCD does not check for validity before removal so be careful!
+1. Open the `EnumType` you wish to remove by selecting **Edit EnumType**.
+2. Click on the **Remove** button.
 
-
-
+> **WARNING**: OpenSCD does not perform validity checks before removal, so exercise caution when deleting EnumTypes.
 
 
