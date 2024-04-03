@@ -4,37 +4,38 @@
 <img align="right" src="https://user-images.githubusercontent.com/66802940/132066144-6efe36e8-544e-487d-9bdf-70829ab878fd.png" alt="alt text" width="250">
 
 
-You can use OpenSCD to add new `BDA`s to an existing `DAType`. 
-1. Navigate to the `DAType` you want to edit and open the **Edit DAType** wizard.
-2. Click on **DATA ATTRIBUTE** button in the middle of the wizard. 
+To add new `BDA`s to an existing `DAType` using OpenSCD, follow these steps:
+ 
+1. Navigate to the `DAType` you wish to edit and open the **Edit DAType** wizard.
+2. Click on the **DATA ATTRIBUTE** button located in the middle of the wizard. 
 
 *Settings*:
-1. **name***: If you choose to have a `BDA` from IEC&#8239;61850 namespace consult IEC&#8239;61850&#x2011;7&#x2011;4. Otherwise make sure to start with an lower case latter [a-z]
-2. **desc**: user-defined description field
-3. **bType***: The attributes basic type. If *Enum* or *Struct* the **type** field may not be empty.
-4. **type***: Type is defined as string in the SCL but is a selector in OpenSCD. If **bType** is *Struct* the selector shows all `DAType` - `id`'s in the project. Without existing `DAType` in the project you cannot create a `BDA`. If **bType** is *Enum* the selector shows all `EnumType` - `id`'s in the project. 
-5. **sAddr**: user-defined string to describe a short address 
-6. **valKind**: Might be missing and if not must be either true or false.
-7. **valImport**: 
-8. **Val**: Value element that allow you to pre-define the value offline. This can be added to any data attribute (`DA` or `BDA`). 
+1. **name***: If you intend to include a `BDA` from the IEC 61850 namespace, refer to the guidelines provided in the IEC 61850-7-4 standard. Alternatively, if you are creating a custom `BDA`, ensure that its name begins with a lowercase letter (a-z).
+2. **desc**: Provide a user-defined description for the attribute.
+3. **bType***: Select the basic type of the attribute. If *Enum* or *Struct* is chosen, the **type** field must not be left empty.
+4. **type***: Type is defined as a string in the SCL but is a selector in OpenSCD. If the **bType** is set to *Struct*, the selector displays all `DAType` - `id`'s in the project. Note that without existing `DAType` in the project, you cannot create a `BDA` with a Struct type. Conversely, if the **bType** is **Enum**, the selector displays all `EnumType` - `id`'s in the project.
+5. **sAddr**: This is a user-defined string used to describe a short address for the attribute.
+6. **valKind**: This field may be optional. If present, it must be set to either true or false.
+7. **valImport**: Specify whether the value should be imported.
+8. **Val**: This field allows you to pre-define the value offline for the attribute. It can be added to any data attribute (`DA` or `BDA`).
 
-> **NOTE:**  `Val` definition does not make sense for all function constraints (`FC`). E.g status type data attribute as `stVal` is not very useful. For other data attributes it perfectly makes sense to pre-define the value. E.g. the `ctlModel` 
+> **NOTE:** The `Val` definition may not be relevant for all function constraints (`FC`). For example, defining a value for a status-type data attribute like `stVal` may not be very useful. However, for other data attributes, such as `ctlModel`, pre-defining the value can be quite meaningful.
 
-> **CHECKS**: Missing or wrong `name` is covered by schema validator. Missing or wrong `type` is covered by template validator. 
-
+> **CHECKS:** The schema validator covers missing or incorrect `name` attributes, while the template validator addresses missing or incorrect `type` attributes.
 
 <img align="right" src="https://user-images.githubusercontent.com/66802940/132106055-277fff5a-9b59-4454-be8d-fd4d4049d056.png" alt="alt text" width="250">
 
 **Edit BDA**
 
-You can use OpenSCD to manipulate existing `BDA`. 
-1. Navigate to `DAType` list in **template editor**
-2. Click on `DAType` that contains the `BDA` you want to edit 
-2. Click on child `BDA` you want to edit
+You can use OpenSCD to modify existing `BDA` elements. Here's how:
+
+1. Navigate to the list of `DAType` in the **Template editor**.
+2. Click on the `DAType` that contains the `BDA` you want to edit.
+3. Click on the child `BDA` you wish to modify.
 
 *Settings*:
 
-The settings are the same a in the **Add BDA** wizard with the difference that there is a remove button.
+The settings are the same as those in the **Add BDA** wizard, with the addition of a remove button for deletion.
 
 *Example:*
 ```
@@ -42,20 +43,13 @@ The settings are the same a in the **Add BDA** wizard with the difference that t
 ```
 &nbsp;
 
+
 **Remove BDA**
 
-1. Open **Edit DA** wizard
-2. Click on **Remove** button
+To delete a `BDA` from a `DAType`, follow these steps:
 
-> **WARNING**: OpenSCD does not check for validity before removal so be careful!
+1. Open the **Edit DAType** wizard.
+2. Click on the `BDA` you want to remove.
+3. Click on the **Remove** button.
 
-
-
-
-
-
-
-
-
-
-
+> **WARNING**: Be cautious when removing `BDA`s as OpenSCD does not perform validity checks before deletion.
