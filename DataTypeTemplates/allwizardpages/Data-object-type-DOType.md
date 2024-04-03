@@ -1,27 +1,27 @@
-
 **Add DOType**
 
 <img align="right" src="https://user-images.githubusercontent.com/66802940/133856906-5b1e5d93-4a0f-4d26-9ad6-fd8705026193.png" alt="alt text" width="200">
 
+To create a new `DOType`, follow these steps:
 
-1. Navigate to the list of `DOType`'s in the **template editor**
-2. Click on **Add DOType**
-3. Select either a `DOType` from the template library or an empty one (empty **value** field)
+1. Navigate to the list of `DOType`s in the **template editor**.
+2. Click on the **Add DOType** button.
+3. Select either a `DOType` from the template library or leave the **value** field empty.
 
 *Settings*: 
-1. **id***: make sure that id is unique in the whole project. 
-2. **desc**: user-defined description field
+1. **id***: Ensure that the ID is unique within the entire project. 
+2. **desc**: Provide a user-defined description.
 
 *From IEC 61850*
 
-OpenSCD templates have suggestions for all common data classes defined in the IEC&#8239;61850&#x2011;7&#x2011;3. Other than with `EnumType`'s however you will have to edit the imported `DOType` to fit the needs. 
+OpenSCD templates provide suggestions for all common data classes defined in the IEC&#8239;61850&#x2011;7&#x2011;3. However, unlike `EnumType`s, you will need to edit the imported `DOType` to suit your requirements.
 
-> NOTE: `DOType` in the OpenSCD templates contain often a minimal `DOType` or `CDC`. You will in most cases have to add more children to fit your needs. Check the `DOType` definition in the standard.
+> NOTE: `DOType`s in the OpenSCD templates often contain only a minimal `DOType` or `CDC`. In most cases, you will need to add more children to customize it for your needs. Refer to the `DOType` definition in the standard for guidance.
 
 
 *User-defined* 
 
-An black `DOType` is added to the project, that in a lot of cases is invalid so do not stop here.
+A blank `DOType` is added to the project, which in many cases is invalid, so do not stop here.
 
 <img align="right" src="https://user-images.githubusercontent.com/66802940/133857438-05b4b1bc-b931-4fbd-a887-a25b03e06d64.png" alt="alt text" width="250">
 
@@ -29,31 +29,29 @@ An black `DOType` is added to the project, that in a lot of cases is invalid so 
 
 **Edit DOType**
 
-1. Navigate to the `DOType`'s list in the **template editor**
-2. Click on the `DOType` you want to edit
+1. Navigate to the list of `DOType`s in the **Template editor**.
+2. Click on the `DOType` you want to edit.
+
 
 &nbsp;
 
 
 *Settings*:
 
-1. **id***: make sure that id is unique in the whole project. 
-2. **desc**: user-defined description field
-3. **cdc***: common data class definition acc. to IEC 61850-7-3
-3. List of all child `DA` of `DO`. The item shows the `id` as well as the type - `bType`. When the type starts with **#** than the `DA` is either a constructed attribute or an enumeration. `SDO` are always constructed data and are referencing to a `DOType` itself. 
-
+1. **id***: Ensure that the id is unique in the entire project. 
+2. **desc**: User-defined description field.
+3. **cdc***: Common Data Class definition according to IEC 61850-7-3.
+4. List of all child `DA` of `DO`. Each item shows the `id` and the type (`bType`). If the type starts with **#**, then the `DA` is either a constructed attribute or an enumeration. `SDO` attributes are always constructed data and reference a `DOType` itself.
 
 &nbsp;
 
+
 **Remove DOType**
 
-1. Open the `DOType` you want to remove  **Edit DOType** 
-2. Click on **Remove** button
+1. Open the `DOType` you want to remove in the **Edit DOType** wizard.
+2. Click on the **Remove** button.
 
-
-> **WARNING**: OpenSCD does not check for validity before removal so be careful!
-
-
+> **WARNING**: OpenSCD does not perform validity checks before removal, so proceed with caution!
 
 *Example*:
 ```
