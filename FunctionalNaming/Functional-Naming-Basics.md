@@ -1,8 +1,9 @@
-Functional naming is a concept that allows to create a data model structure in a IED based on the function structure in the substation section. The function structure is constructed from four elements `Function`, `SubFunction`, `EqFunction` and `EqSubFunction` where `SubFunction` is a child of `Function` or `SubFunction` itself and `EqSubFunction` is a child of `EqFunction` or `EqSubFunction` itself.
+Functional naming is a concept that enables the creation of a structured data model within an IED based on the functional hierarchy within a substation. This hierarchy consists of four elements: `Function`, `SubFunction`, `EqFunction`, and `EqSubFunction`. `SubFunction` is a child of `Function` or another `SubFunction`, while `EqSubFunction` is a child of `EqFunction` or another `EqSubFunction`.
 
-`Function` as an element is used to add functional structure to non-equipment type process elements like `Substation`, `VoltageLevel`, `Bay`, `Line`, `Process` and others. `EqFunction` can be allocated in equipments as `PowerTransformer`, `ConductingEquipment`, `GeneralEquipment` and others.
+`Function` elements are used to define functional structure for non-equipment process elements such as `Substation`, `VoltageLevel`, `Bay`, `Line`, and `Process`. `EqFunction` elements can be allocated to equipment elements such as `PowerTransformer`, `ConductingEquipment`, and `GeneralEquipment`.
 
-This type of structure allows the user of the SCL to group and organize [logical node references]() in the `Substation` section. Let's assume one wants to specify a distance protection within bay 1 that in addition to that shall have a general trip one could either directly reference in the bay 1 as
+This structured approach allows users to organize [logical node references]() within the `Substation` section. For instance, to specify a distance protection within Bay 1 along with a general trip, one could directly reference Bay 1 as part of this hierarchy.
+
 
 ```xml
 
@@ -16,7 +17,8 @@ This type of structure allows the user of the SCL to group and organize [logical
 
 ```
 
-Although perfectly fine with a growing number of logical node references within the same bay it could not be readable any more. As an alternative the distance protection could be implemented as such
+While referencing logical nodes directly within a bay is acceptable, readability may become an issue as the number of logical node references grows. An alternative approach to improve readability is to implement the distance protection as follows:
+
 
 ```xml
 <Bay name="bay1">
@@ -39,7 +41,7 @@ Although perfectly fine with a growing number of logical node references within 
 
 ```
 
-An example for the use of `EqFunction` could be something like:
+An example illustrating the use of `EqFunction` could be as follows:
 
 ```xml
 <ConductingEquipment name="QB1" type="DIS">
@@ -58,9 +60,9 @@ An example for the use of `EqFunction` could be something like:
 
 ```
 
-Can you guess what it is? Would you be able to if these have been directly referenced in the bay in addition to the distance protection.
+Can you infer its purpose? Would you be able to do so if these elements had been directly referenced in the bay along with the distance protection?
 
-> NOTE: The element logical device `LDevice` in the IED has a similar purpose as the function structure in the substation section. It has been designed to structure logical nodes to groups. That is why the function structure can be transformed into logical devices! OpenSCD allows you to do so using [Create SPECIFICATION IED]()
+> Note: The logical device element (`LDevice`) in the IED serves a similar purpose to the function structure in the substation section. It is intended to organize logical nodes into groups. Consequently, the function structure can be transformed into logical devices. OpenSCD facilitates this transformation using [Create SPECIFICATION IED]().
 
 **Create function structure in OpenSCD**
 [Manipulate function type elements with OpenSCD](https://github.com/openscd/open-scd/wiki/Function)
