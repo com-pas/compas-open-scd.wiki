@@ -1,8 +1,10 @@
-By default the function structure is hidden. You can un-hide it using the toggle button **Filter function type element** on the upper corner of the **Substation** editor.
+The function structure is initially hidden. You can reveal it by toggling the **Filter function type element** button located in the upper corner of the **Substation** editor.
+
 
 <img width="300" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183363763-d9bcd212-4374-4e60-a4d8-9167156a1f8a.png">
 
-The elements `Function`, `SubFunction`, `EqFunction` and `EqSubFunction` can be allocated in specific parent elements only each in others. OpenSCD guides you here. Click the more add button of the parent element and see if any of the options is shown like so for **Function**
+The elements `Function`, `SubFunction`, `EqFunction`, and `EqSubFunction` can only be allocated in specific parent elements. OpenSCD provides guidance in this regard. To check for allocation options, click the **Add** button next to the parent element and see if any of the options are available, such as for **Function**.
+
 
 <img width="350" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183364768-869b6654-25a7-47c2-ad0f-a5382e953b55.png">
 
@@ -15,85 +17,95 @@ or so for **EqFunction**
 **Function type element wizards**
 <img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183365686-f4f78d0d-4c32-4aaa-be00-ad53e19ec8df.png">
 
-All wizards for the elements `Function`, `SubFunction`, `EqFunction` and `EqSubFunction` have the same attributes and the same restrictions. (see **Add Function** as representative for the others as well)
-The wizard dialog allows to add all tree attributes:
 
-- `name`: name of the function
-- `desc`: human readable description of the function
-- `type`: user definable function type
+All wizards for the elements `Function`, `SubFunction`, `EqFunction`, and `EqSubFunction` share the same attributes and restrictions. For instance, the **Add Function** wizard serves as a representative for the others. The wizard dialog enables you to add the following three attributes:
 
-&nbsp;
+- `name`: The name of the function.
+- `desc`: A human-readable description of the function.
+- `type`: A user-definable function type.
 
-**Create Function**
-
-To crate a new `Function` element
-
-1. select a correct parent e.g. `Bay`
-2. click on the **add more** button
-3. click on **Function**
-4. add at least **name** and click **Save**
-
-**Edit Function**
-
-To edit `Function` element
-
-1. select the Function element within the **Substation** editor
-2. click on the **edit** button
-3. do the changes and click **Save**
 
 &nbsp;
 
-**Create SubFunction**
+**Create Function:**
 
-To crate a new `SubFunction` element
+To create a new `Function` element, follow these steps:
 
-1. select a correct parent `Function` or `SubFunction`
-2. click on the **add more** button
-3. click on **SubFunction**
-4. add at least **name** and click **Save**
+1. Select the appropriate parent element, such as `Bay`.
+2. Click on the **Add More** button.
+3. Choose **Function** from the options.
+4. Provide at least a **name** for the function, then click **Save**.
 
-**Edit SubFunction**
 
-To edit `SubFunction` element
+**Edit Function:**
 
-1. select the **SubFunction** element within the **Substation** editor
-2. click on the **edit** button
-3. do the changes and click **Save**
+To edit a `Function` element:
 
-&nbsp;
-
-**Create EqFunction**
-
-To crate a new `EqFunction` element
-
-1. select a correct parent e.g. `ConductingEquipment`
-2. click on the **add more** button
-3. click on **EqFunction**
-4. add at least **name** and click **Save**
-
-**Edit EqFunction**
-
-To edit `EqFunction` element
-
-1. select the **EqFunction** element within the **Substation** editor
-2. click on the **edit** button
-3. do the changes and click **Save**
+1. Select the desired `Function` element within the **Substation** editor.
+2. Click on the **Edit** button.
+3. Make the necessary changes, then click **Save**.
 
 &nbsp;
 
-**Create EqSubFunction**
+**Create SubFunction:**
 
-To crate a new `EqSubFunction` element
+To create a new `SubFunction` element:
 
-1. select a correct parent `EqFunction` or `EqSubFunction`
-2. click on the **add more** button
-3. click on **EqSubFunction**
-4. add at least **name** and click **Save**
+1. Select the appropriate parent, either a `Function` or another `SubFunction`.
+2. Click on the **Add more** button.
+3. Choose **SubFunction** from the options.
+4. Provide at least a **name**, then click **Save**.
 
-**Edit EqSubFunction**
 
-To edit `EqSubFunction` element
+**Edit SubFunction:**
 
-1. select the **EQSubFunction** element within the **Substation** editor
-2. click on the **edit** button
-3. do the changes and click **Save**
+To edit a `SubFunction` element:
+
+1. Select the desired **SubFunction** within the **Substation** editor.
+2. Click on the **Edit** button.
+3. Make the necessary changes, then click **Save**.
+
+&nbsp;
+
+**Create EqFunction:**
+
+To create a new `EqFunction` element:
+
+1. Select the appropriate parent, such as `ConductingEquipment`.
+2. Click on the **Add More** button.
+3. Choose **EqFunction** from the options.
+4. Provide at least a name, then click **Save**.
+
+
+**Edit EqFunction:**
+
+To edit an existing `EqFunction` element:
+
+1. Select the desired **EqFunction** element within the **Substation** editor.
+2. Click on the **Edit** button.
+3. Make the necessary changes and click **Save** to confirm the modifications.
+
+
+&nbsp;
+
+
+**Create EqSubFunction:**
+
+To create a new `EqSubFunction` element:
+
+1. Select the appropriate parent, either `EqFunction` or `EqSubFunction`.
+2. Click on the **Add More** button.
+3. Choose **EqSubFunction** from the list of options.
+4. Provide at least a name for the new element and click **Save** to confirm the creation.
+
+
+**Edit EqSubFunction:**
+
+To edit an existing `EqSubFunction` element:
+
+1. Select the **EqSubFunction** element within the **Substation** editor.
+2. Click on the **Edit** button.
+3. Make the desired changes.
+4. Click **Save** to confirm the modifications.
+
+
