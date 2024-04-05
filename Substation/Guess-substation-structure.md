@@ -1,26 +1,27 @@
+The `Substation` element is considered optional and is often absent in what are referred to as "bottom-up" projects. However, in `OpenSCD`, you have the ability to add the `Substation` element retrospectively.
 
-The `Substation` is an optional element and therefore is often missing in so-called bottom-up projects. With `OpenSCD` you can add the `Substation` element in the aftermath. 
+To facilitate this process, OpenSCD introduces the `guess` function, which aims to expedite the task or provide beginners with guidance on what to do next.
 
-For exactly this purpose the `guess` function has been introduced to `OpenSCD` to either speed up this task or to give pure beginner an impression what to do. 
-
-> NOTE: A guess will never be perfect as it is based on assumptions (see below) that not necessary fit to the IEDs you have in the `SCL` file. However, you can give it a try as you can always `undo`.
- 
-This is how you can use the function:
-- Open and `SCL` file with missing substation or delete all `Substation`elements
-- Click on the fab button **+Add Substation**
-- In the dialog **Add Substation** check the box **Guess content**
-- Choose the `(ctlModel)` (**Control model**) that identify your switch gear in the IED
-- Start **GUESS CONTENT**
+> Note: The accuracy of the guess function is not guaranteed, as it relies on assumptions (see below) that may not always align with the IEDs present in the `SCL` file. Nevertheless, feel free to try it out, as you can always `undo` changes if needed.
 
 
-> NOTE: The biggest challenge with the guess function is to identify the amount of voltage levels (`VoltageLevel`), bays (`Bay`) and so-called conducting equipment or primary equipment(`ConductingEquipment`).
+Here's how you can utilize the function:
 
-We therefore have to make some basic assumptions that is:
-- Assumes only one voltage level  
-- Bays are identified with the logical node `CSWI`. That means, if there is at least a logical node `CSWI` and the mandatory data object `Pos` matches the chosen control model (ctlModel) a bay is created for this particular IED.
-- Each of the logical nodes `CSWI` with matching `ctlModel ` represents a conducting equipment. If a `XCBR` is connected to it (same `prefix` and `inst` in the same `LDevice`), the conducting equipment `type` is `CBR` in every other case `DIS`. 
-- Logical node connections `LNode` are automatically assigned to the conducting equipment. Ideally this is the `CSWI`, a `XCRB` or `XSWI` and `CILO`
+- Open an `SCL` file with a missing `Substation` or delete all existing `Substation` elements.
+- Click on the fab button **+Add Substation**.
+- In the dialog **Add Substation**, check the box **Guess content**.
+- Choose the `(ctlModel)` (**Control model**) that identifies your switchgear in the IED.
+- Start the **GUESS CONTENT** process.
 
-> TIP: Especially the assumption that there is only one voltage level does not match big files with lots of IEDs. Use the **Move** function to allocate bays to other voltage levels.
+> NOTE: The primary challenge with the guess function lies in accurately identifying the quantity of voltage levels (`VoltageLevel`), bays (`Bay`), and conducting equipment or primary equipment (`ConductingEquipment`).
 
 
+Therefore, we need to rely on some basic assumptions, which are as follows:
+
+- We assume the presence of only one voltage level.
+- Bays are identified using the logical node `CSWI`. This means that if there is at least one logical node `CSWI` present, and its mandatory data object `Pos` matches the chosen control model (`ctlModel`), a bay is created for that particular IED.
+- Each logical node `CSWI` with a matching `ctlModel` represents a conducting equipment. If a `XCBR` is connected to it (with the same `prefix` and `inst` in the same `LDevice`), the conducting equipment `type` is classified as `CBR`; otherwise, it is classified as `DIS`.
+- Logical node connections (`LNode`) are automatically assigned to the conducting equipment. Ideally, this includes the `CSWI`, a `XCBR` or `XSWI`, and `CILO`.
+
+
+> TIP: The assumption that there is only one voltage level may not hold true for large files with numerous IEDs. In such cases, utilize the **Move** function to allocate bays to other voltage levels as needed.
