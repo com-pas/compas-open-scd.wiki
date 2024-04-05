@@ -13,7 +13,6 @@ The wizard does not enable direct manipulation of the logical node reference, bu
 
 Removes the logical node reference from the parent element.
 
-
 &nbsp;
 
 **Duplicate Logical Node Reference**
