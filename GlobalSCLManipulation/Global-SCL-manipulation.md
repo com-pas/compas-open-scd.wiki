@@ -1,4 +1,4 @@
-This page explains with features that are not related to a specific process within a SCL. They have a global character and can be used for a lot of different task. At the moment these is a
+This page explains features that have a global character and are not related to a specific process within an SCL. They can be utilized for a wide range of tasks. Currently, there is a:
 
 - [Merge functionality](https://github.com/openscd/open-scd/wiki/Merge-functionality)
 - [XML editor](https://github.com/openscd/open-scd/wiki/XML-code-editor) - pro mode
