@@ -1,17 +1,20 @@
-The Report is a services defined in the IEC 61850-7-2. It allows event driven communication by introducing trigger options to the Report which allow the server to create a Report and send it to the client based on events in the substation. This services is commonly applied for communication between the bay level equipment and station level equipment and is used for signals like:
+The Report is a service defined in the IEC 61850-7-2 standard. It facilitates event-driven communication by incorporating trigger options into the Report, enabling the server to generate a report and transmit it to the client based on events occurring in the substation. This service is commonly applied for communication between bay-level equipment and station-level equipment and is utilized for signals such as:
 
 1. Measurement information
-2. Status of switch gear and other sensors in the substation
+2. Status of switchgear and other sensors in the substation
+
 
 **Report Control Block**
 
-The configuration of Reports or to be more precise Report Control Blocks is done on the SCL element `ReportControl`, its child elements `TrgOpts` (trigger options), `OptFields` (optional fields) and `RptEnabled` (containing the clients) and its referenced `DataSet` element. The reference to its `DataSet` is set through the attribute `datSet` in the `ReportControl` element.
+The configuration of Reports, specifically Report Control Blocks, is managed through the SCL element `ReportControl` and its associated child elements: `TrgOpts` (trigger options), `OptFields` (optional fields), and `RptEnabled` (containing the clients) and its referenced `DataSet` element. Additionally, it references a `DataSet` element using the `datSet` attribute within the `ReportControl` element.
 
-> NOTE: `ReportControl` must reside in the `LN0` or `LN` element and `ReportControl` and its referenced `DataSet` must have the same parent
+> Note: The `ReportControl` element must reside within the `LN0` or `LN` element, and both the `ReportControl` and its referenced `DataSet` must share the same parent element.
+
 
 **Dynamic vs. Static Reporting**
 
-Reports need to be configured in three steps and depending on the strategy - dynamic vs static reporting - online or in a system configuration tool(SCT) or IED configuration tool (ICT)
+Configuring reports involves three steps, which can be executed either dynamically or statically, depending on the chosen strategy. Dynamic configuration occurs online, while static configuration takes place in a system configuration tool (SCT) or an IED configuration tool (ICT).
+
 
 | basic step                         |  static reporting                                                                                                    | dynamic reporting                                                                                                                                       |
 | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
