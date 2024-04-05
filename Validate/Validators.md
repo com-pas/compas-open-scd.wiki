@@ -1,7 +1,6 @@
-Validators are the backbone of this editor. It is very tricky to handle the complexity of an SCL file without it. This is ecpecially true for people just starting to work with SCL file and or with OpenSCD. In most cases we try to avoid producing invalid files but especially in **expert mode** with is not always possible.
+Validators play a crucial role in the functionality of this editor, particularly in handling the complexity of SCL files. This is especially valuable for users who are new to working with SCL files or using OpenSCD. While we strive to prevent the creation of invalid files, particularly in expert mode, it's not always feasible.
 
-There are two validation functions implemented at the moment. Both are triggered on opening an project or creating a new project. So every time the project basis change. And all validators are triggered on every editor action. That means every time there are changes in the project basis. All results are displayed in the **diagnostics** pane (Ctrl D) and are group by the validation function
-
+Currently, there are two validation functions implemented, both of which are triggered when opening or creating a new project, as well as on every editor action. This means that whenever there are changes to the project basis, these validators are activated. The results of these validations are displayed in the **diagnostics** pane (accessible via Ctrl + D) and are grouped according to the validation function.
 
 1. [Schema validator](https://github.com/openscd/open-scd/wiki/Validate-schema)
 2. [Templates validator](https://github.com/openscd/open-scd/wiki/Validate-template)
