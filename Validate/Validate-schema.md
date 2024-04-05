@@ -1,5 +1,5 @@
-Schema validation is the most important validation tool. It is crucial to make sure that there are no schema related issues latest on saving the project, as the schema defines the SCL structure it therefore ensures interoperability and should be a minimal requirement.
+Schema validation serves as a critical validation tool, ensuring that there are no schema-related issues when saving the project. Since the schema defines the structure of the SCL, it guarantees interoperability and should be considered a fundamental requirement.
 
-Under the hood we are using the industry standard to do schema validation [libxml2](https://en.wikipedia.org/wiki/Libxml2). The external library can be used by other web based tools as well. We have create another repository [xmlvalidate.js](https://github.com/openscd/xmlvalidate.js) that allows you to use the schema validation. 
+Under the hood, we utilize the industry-standard for schema validation [libxml2](https://en.wikipedia.org/wiki/Libxml2). The external library can also be utilized by other web-based tools. We have created another repository, [xmlvalidate.js](https://github.com/openscd/xmlvalidate.js), which enables the use of schema validation.
 
-The results/issues are show in the **diagnostics** pane and als important when there are no issues and the schema validation is successful. This at the end what you want to see :).
+The results of schema validation, including any issues encountered, are displayed in the **diagnostics** pane. It's essential to note when there are no issues, indicating successful schema validation, which is ultimately the desired outcome.
