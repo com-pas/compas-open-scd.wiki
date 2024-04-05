@@ -1,22 +1,25 @@
 &nbsp;
 
-Logical node references are not visible so long the function structure is filtered. (see [Function](https://github.com/openscd/open-scd/wiki/Function) for more detail). When the function structure is visible logical node references are renders using the first letter of the logical node class e.g. **P** for protection or **C** for control. The element is an action icon. You can click on it and see what action can be performed (edit, duplicate, remove)
+Logical node references are not visible as long as the function structure is filtered. (see [Function](https://github.com/openscd/open-scd/wiki/Function) for more detail). Once the function structure is visible, logical node references are displayed using the first letter of the logical node class, such as **P** for protection or **C** for control. Each element is accompanied by an action icon. Clicking on this icon reveals available actions, including edit, duplicate, and remove.
 
-**Edit Logical Node reference**
 
-The wizard does not allow you to manipulate the logical node reference but it can give you a bit more insight into its structure for trouble shooting in falsy SCL files.
+**Edit Logical Node Reference**
 
-&nbsp;
-
-**Remove Logical Node reference**
-
-Removes the logical node reference from the parent element
+The wizard does not enable direct manipulation of the logical node reference, but it provides additional insight into its structure for troubleshooting in incorrect SCL files.
 
 &nbsp;
 
-**Duplicate Logical Node reference**
+**Remove Logical Node Reference**
 
-This feature is allowed on logical node references with `iedName = None` (pointer into the data type template). It allows faster instantiate the same logical nodes from the data type templates section by cloning an already existing one and incrementing the logical node instance (`lnInst`). E.g. you need 7 zone for a distance protection. Each is a logical node of the class `PDIS`. You can then ad one using the create wizard and the others can be cloned with the duplicate feature.
+Removes the logical node reference from the parent element.
+
+
+&nbsp;
+
+**Duplicate Logical Node Reference**
+
+This feature is permitted on logical node references with `iedName = None` (pointer into the data type template). It facilitates faster instantiation of identical logical nodes from the data type templates section by cloning an existing one and incrementing the logical node instance (`lnInst`). For instance, if you require 7 zones for a distance protection, each being a logical node of the class `PDIS`, you can add one using the create wizard, and the others can be cloned using the duplicate feature.
+
 
 &nbsp;
 
@@ -26,27 +29,33 @@ This feature is allowed on logical node references with `iedName = None` (pointe
 
 <img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183966897-1bf30296-9132-4224-9fba-754a0f17c2dc.png">
 
-To create a new logical node reference either
+To create a new logical node reference, you can either
 
 - click on the icon <img width="20" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183966575-b7b6aff3-db56-46b5-8aa1-f3f2786b460f.png">
   or
-- navigate to the element you want to add the logical node reference to
-- click on the **add more** icon
-- Click on **LNode**
+- navigate to the element where you want to add the logical node reference.
+- click on the **add more** icon.
+- Click on the **LNode**.
 
 &nbsp;
 
+
 **Reference to instantiated Logical Node in IED**
 
-To create a reference ot a logical node within an IED you can navigate to any process structure type element in the substation section and click in the icon show in the beginning of the article. The wizard is constructed from two pages.
+To create a reference to a logical node within an IED, follow these steps:
+1. Navigate to any process structure type element in the substation section.
+2. Click on the corresponding icon as shown at the beginning of the article. This will open a wizard with two pages.
 
 _Select IED_
+This page allows you to select the IED from which you want to reference the logical node.
 
-Allows to select the IED you want to have the logical node from
 
 _Select Logical Node_
 
-Show all logical nodes form the selected IEDs on the first page. IEDs can have a lot of logical node references and we therefore recommend to use the filter function. You can filter for the IED the logical device as well as the prefix and the class of the logical node you want to reference. NOTE: If the logical node has been referenced to another element in the substation OpenSCD won't allow you to reference it twice.
+This page displays all logical nodes from the selected IEDs. Since IEDs can have numerous logical node references, we recommend using the filter function to narrow down your search. You can filter by the IED, logical device, prefix, and class of the logical node you want to reference. 
+
+Note: If the logical node has already been referenced to another element in the substation, OpenSCD will not allow you to reference it twice.
+
 
 &nbsp;
 
@@ -54,11 +63,12 @@ Show all logical nodes form the selected IEDs on the first page. IEDs can have a
 
 <img width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183970914-4e49c7d7-b9b3-4b78-93db-236dcd76f5f8.png">
 
-To create a reference to a template logical node in the data type templates section of the file navigate to one of the functional structure element like `Function` and click on the **add more** and click on **LNode**. The wizard has only one page that is showing all `LNodeType` elements with its `lnClass` and `id`.
+To create a reference to a template logical node in the data type templates section of the file, navigate to one of the functional structure elements like `Function`, and click on the **add more** button. Then, select **LNode** from the options. The wizard will display all `LNodeType` elements with their `lnClass` and `id` on a single page.
 
-> NOTE: You can select multiple templates but you cannot make multiple instance of one template in this wizard. See the duplicate feature in this article
+> NOTE: While you can select multiple templates, you cannot create multiple instances of the same template in this wizard. For duplicating templates, refer to the duplicate feature described in this article.
 
-> NOTE: You can navigate between the wizard to instantiate a new logical node and the one to reference to an instantiated logical node. Click on the **more vert** button on the upper right corner of the wizard and select the click on the proposed - other - wizard.
+> NOTE: You can switch between the wizard for instantiating a new logical node and the one for referencing an instantiated logical node. Click on the **more_vert** button on the upper right corner of the wizard, then select the desired option from the list.
+
 
 <img width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183976043-3e56acf7-641c-4568-a5af-546a599f7f0a.png">
 <img width="220" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183976150-fcc738a6-8240-458d-988e-5b9e343e1e9f.png">
