@@ -1,3 +1,3 @@
-One of the things that user might be different in OpenSCD compared to a desktop application is **Save project**. As OpenSCD runs in the browser we use the browser standard behavior to save files and in most browsers this means that the file is downloaded in the download folder on your machine directly. 
+One difference users may encounter in OpenSCD compared to a desktop application is the handling of **saving projects**. Since OpenSCD operates within a browser environment, saving files follows the standard behavior of the browser. Typically, this means that files are automatically downloaded to the user's default download folder on their machine.
 
-HOWEVER, you can change this standard behavior. In Chrome and Chromium, this setting is called **Ask where to save each file before downloading**. 
+However, users have the option to customize this behavior. For instance, in Chrome and Chromium browsers, this setting can be adjusted by enabling the option labeled **Ask where to save each file before downloading**.
