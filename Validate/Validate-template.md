@@ -1,15 +1,14 @@
-The templates validator can find issues that the schema validator cannot, because the issues are not connected to the schema defined in IEC 61850-6 but with other parts of the standard: IEC 61850-7-3/IEC 61850-7-4/IEC 61850-8-1.
+The templates validator serves a distinct purpose from the schema validator by identifying issues that are not related to the schema defined in IEC 61850-6, but rather with other sections of the standard such as IEC 61850-7-3, IEC 61850-7-4, and IEC 61850-8-1.
 
-> NOTE: OpenSCD is using name space description (NSD) files as a reference (how it should be). These files are provided by the standard but not for all Editions. That is why we only validate the `DataTypeTemplate` section for projects 2007B3 and higher (Edition 2.1).
+> NOTE: It's important to note that OpenSCD utilizes namespace description (NSD) files as a reference for validation purposes, as per the standard's guidelines. However, these files are not available for all editions of the standard. Consequently, the validation of the `DataTypeTemplate` section is only performed for projects from 2007B3 and higher (Edition 2.1).
 
 
-
-The validator is triggered on every change in the project basis and the results are displayed in the **diagnostics** pane like so:
+The validator is activated with each modification to the project basis, and the outcomes are exhibited in the **diagnostics** pane as follows:
 
 ![grafik](https://user-images.githubusercontent.com/66802940/133213707-80789ca7-b23f-467e-9142-711e54ffe70c.png)
 
 
-There rules we have implemented so far cover the following issues:
+The implemented rules currently address the following issues:
 
 - Mandatory `DO` is missing in `LNodeType`
 - Mandatory `DA` is missing in the `DOType`
