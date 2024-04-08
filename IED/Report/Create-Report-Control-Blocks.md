@@ -1,26 +1,26 @@
 **Open create wizard**
 
-In order to get to the Report Control Block
+To access the Report Control Block, follow these steps:
 
-1. navigate to the **Substation** editor
-2. click on the **R** icon button in the upper left corner
-3. click in **Report+**
-4. select the `IED` you want to store the Report in
+Option 1:
+1. Navigate to the **Substation** editor.
+2. Click on the **R** icon button located in the upper left corner.
+3. Select **Report+**.
+4. Choose the desired `IED` you wish to store the Report in.
 
-or
+Option 2:
+1. Navigate to the **Substation** editor.
+2. Click on one of the IEDs in the editor.
+3. Click on the **R** action icon.
+4. Click on **Report+**.
 
-1. navigate to the **Substation** editor
-2. click one of the IEDs in the editor
-3. click on the **R** action icon
-4. click in **Report+**
-
-> NOTE: The `ReportControl` element, its child elements and its referenced `DataSet` element are saved to the first `LN0` element in the selected `IED`.
+> NOTE: The `ReportControl` element, along with its child elements and the referenced `DataSet` element, are saved to the first `LN0` element within the selected `IED`.
 
 &nbsp;
 
-This create wizard consists of four pages. All pages need to be filled properly to be able to add the Report Control Block and its DataSet to the SCL. You can navigate between the pages using the buttons in the footer.
+This creation wizard comprises four pages. All pages must be completed accurately to add the Report Control Block and its DataSet to the SCL. You can move between the pages using the buttons in the footer.
 
-> NOTE: The **Save** button that adds the Report Control Block to the SCL is on the last page.
+> NOTE: The **Save** button, which adds the Report Control Block to the SCL, is located on the last page.
 
 &nbsp;
 
@@ -28,16 +28,17 @@ This create wizard consists of four pages. All pages need to be filled properly 
 
 **ReportControl page**
 
-This page contains a set of settings the server needs to have to be able to generate a Report:
+This page contains a set of settings required by the server to generate a Report:
 
-- `name`: The main identifier for the Report within the SCL. The name must be unique for all `ReportControl` element in the same parent element. Does influence the Report Control Block reference
-- `desc`: optional string that is describing the `ReportControl` element
-- `buffered`: whether the report control is buffered or not
-- `rptID`: a unique identifier for the Report. If empty string the ID will be set to the Report Control Block reference (path to the report control block in the data model)
-- `indexed`: Whether there can be multiple instances of the Report online. When connecting to a Report only one client can work with the Report at a same time due to the TCP/IP type connection. Therefore you need to have multiple instances of the same Report in case more than on client wants to use the same Report
-- `max Clients`: This is the maximum of instances the IED has to instantiate at power-up. This field is reflecting the attribute `max` in the child element `RptEnabled`
-- `bufTime`: The minimum time in [ms] between two Report messages online
-- `intgPd`: The time in [ms] between two Report messages triggered periodically.
+- `name`: The primary identifier for the Report within the SCL. It must be unique for all `ReportControl` elements within the same parent element and influences the Report Control Block reference.
+- `desc`: An optional string describing the `ReportControl` element.
+- `buffered`: Indicates whether the report control is buffered or not.
+- `rptID`: A unique identifier for the Report. If left empty, the ID will be set to the Report Control Block reference (the path to the report control block in the data model).
+- `indexed`: Specifies whether there can be multiple instances of the Report online. Due to the TCP/IP connection type, only one client can work with the Report at a time when connected to it. Therefore, multiple instances of the same Report are needed if more than one client wants to use the same Report.
+- `max Clients`: Reflects the maximum number of instances the IED has to instantiate at power-up. This field corresponds to the `max` attribute in the child element `RptEnabled`.
+- `bufTime`: The minimum time in milliseconds [ms] between two Report messages online.
+- `intgPd`: The time in milliseconds [ms] between two Report messages triggered periodically.
+
 
 &nbsp;
 
@@ -52,12 +53,13 @@ This page contains a set of settings the server needs to have to be able to gene
 <img align="right" width="300" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182343937-266818b7-8894-42fe-99d5-3b559ea89218.png">
 This page allows do define how a Report is triggered once activated.
 
-1. `dchg`: A report is send if any data in the data set is changed in the data model. E.g. the trip signal of a protection function changes from false to true
-2. `qchg`: A report is send if the quality of any of the data is changes. Quality is a bit string that allow to specify the current quality of information and also allow to have indicators on the quality reason. The quality information must be part of the data set otherwise this setting does nothing.
-3. `dupd`: Some data can be triggered on data update in addition to data change. This is often the case for measurement information. Let's assume you want to track our secondary voltage measurement, that is nominally 100 V. If everything work well you do not see any changes in the secondary voltage that you track but you might want to be still be updated from time to time. This trigger as active always when the values is updated in the data model independent if the value itself has been changed.
-4. `period`: If true it triggers the Report periodically depending on the `intgPd` in the parent `ReportControl` attribute
-   > NOTE: If `period` is set to true, but `intgPd` is set to 0 the trigger condition is disabled
-5. `gi`: Stand for general interrogation and allows to actively trigger a Report generation only. It simulates a master slave behavior that the Report services is trying to avoid.
+1. `dchg`: A report is sent if any data in the dataset changes in the data model. For example, if the trip signal of a protection function changes from false to true.
+2. `qchg`: A report is sent if the quality of any data changes. Quality is a bit string that allows specifying the current quality of information and also allows having indicators on the quality reason. The quality information must be part of the dataset; otherwise, this setting has no effect.
+3. `dupd`: Some data can be triggered on data update in addition to data change. This is often the case for measurement information. For instance, if you want to track a secondary voltage measurement that is nominally 100 V, you may not see any changes in the tracked secondary voltage, but you may still want to receive updates from time to time. This trigger is active whenever the value is updated in the data model, regardless of whether the value itself has changed.
+4. `period`: If set to true, it triggers the report periodically depending on the `intgPd` attribute in the parent `ReportControl`. 
+   > NOTE: If `period` is set to true but `intgPd` is set to 0, the trigger condition is disabled.
+5. `gi`: Stands for general interrogation and allows actively triggering report generation only. It simulates a master-slave behavior, which the Report services try to avoid.
+
 
 &nbsp;
 
@@ -65,26 +67,30 @@ This page allows do define how a Report is triggered once activated.
 
 <img align="right" width="250" src="https://user-images.githubusercontent.com/66802940/182344346-7c36c46c-72d3-433d-a274-1f76b4210e08.png">
 
-This page allows do define what extra information in addition to the data itself the Report message has as well.
+This page allows you to define additional information included in the Report message, beyond the data itself:
 
-1. `seqNum`: The sequence number of the Report message. Every time a new Report is generated the sequence number is incremented.
-2. `timeStamp`: The time stamp when the Report message has been generated.
-   > NOTE: This is not the time of the change of data in the Report but the time of the generation of the Report. The coding of this particular time does differ from those in the data set of the report and is not so precise.
-3. `dataSet`: The reference to the `DataSet` connected with this Report. This allows to double check if the correct data is send with the Report
-4. `reasonCode`: The trigger option that triggered the generation of the Report. data change, quality change ...
-5. `dataRef`: The references fo all data in the data set of the Report. This allows the client decode a Report without knowing the structure of the data set.
-6. `entryID`: The ID in the buffer for the Report. Is used for buffered Reports to retrieve only Reports from the buffered that has not been send before.
-7. `configRev`: The `confRev` attribute of the Report. Allows to see if the Report has been re-configured.
-8. `bufOvfl`: Indicates whether there has been a overflow of the buffer
+1. `seqNum`: Represents the sequence number of the Report message. Each time a new Report is generated, the sequence number is incremented.
+2. `timeStamp`: Indicates the timestamp when the Report message has been generated.
+   > NOTE: This timestamp doesn't reflect the time of the data change in the Report but rather the time of Report generation. The encoding of this specific time may differ from that in the dataset of the report and may not be as precise.
+3. `dataSet`: References the `DataSet` associated with this Report. This allows double-checking if the correct data is sent with the Report.
+4. `reasonCode`: Identifies the trigger option that initiated the generation of the Report, such as data change, quality change, etc.
+5. `dataRef`: Lists references to all data in the dataset of the Report. This enables the client to decode a Report without knowing the structure of the dataset.
+6. `entryID`: Represents the ID in the buffer for the Report. It's used for buffered Reports to retrieve only Reports from the buffer that have not been sent before.
+7. `configRev`: Reflects the `confRev` attribute of the Report. It allows checking if the Report has been re-configured.
+8. `bufOvfl`: Indicates whether there has been an overflow of the buffer.
+
 
 &nbsp;
 
-**Data picker**
 
-To define the data set a multi-select data picker is used in the last page of the create wizard. This allows you to select multiple data attributes at the same time. The exampled below picked the data attributes `stVal`, `q` and `t` from the data object `Pos` the logical node `DC CSWI 1` and the logical device `CTRL`.
+**Data Picker**
+
+A multi-select data picker is utilized on the final page of the creation wizard to define the dataset. This enables selecting multiple data attributes simultaneously. In the example below, the data attributes `stVal`, `q`, and `t` are selected from the data object `Pos`, the logical node `DC CSWI 1`, and the logical device `CTRL`.
+
 
 ![grafik](https://user-images.githubusercontent.com/66802940/182344535-9196c230-bf7b-4c90-b248-483cdd22e7d4.png)
 
-> NOTE: If no data is picked the `DataSet` is still created but is empty! You can add data using the edit wizard in a later stage.
+> NOTE: If no data is selected, the `DataSet` is still created, but it will be empty. You can add data using the edit wizard at a later stage.
+
 
 &nbsp;
