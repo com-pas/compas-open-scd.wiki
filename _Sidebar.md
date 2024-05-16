@@ -104,10 +104,12 @@
 
 #### 8.3.9 [Logical node type child DO](https://github.com/openscd/open-scd/wiki/Logical-node-type-child-DO)
 
-## 9. [Functional naming](https://github.com/openscd/open-scd/wiki/Functional-Naming-Basics)
+## 9. [IEC 104 section](https://github.com/openscd/open-scd/wiki/IEC-104-section)
 
-### 9.1 [Manipulate function type elements with OpenSCD](https://github.com/openscd/open-scd/wiki/Function)
+## 10. [Functional naming](https://github.com/openscd/open-scd/wiki/Functional-Naming-Basics)
 
-### 9.2 [Create SPECIFICATION IED from function elements](https://github.com/openscd/open-scd/wiki/Create-Specification-IED-from-functions)
+### 10.1 [Manipulate function type elements with OpenSCD](https://github.com/openscd/open-scd/wiki/Function)
 
-## 10. [OpenSCD legend page](https://github.com/openscd/open-scd/wiki/OpenSCD-legend-page)
+### 10.2 [Create SPECIFICATION IED from function elements](https://github.com/openscd/open-scd/wiki/Create-Specification-IED-from-functions)
+
+## 11. [OpenSCD legend page](https://github.com/openscd/open-scd/wiki/OpenSCD-legend-page)
