@@ -3,7 +3,7 @@
 To access the GOOSE Control Block, follow these steps:
 
 1. Navigate to the **Substation** editor.
-2. Click on the **G** icon button in the upper left corner.
+2. Click on the **G** icon button in the upper right corner.
 3. Click on **GOOSE+**.
 4. Select the `IED` where you want to store the GOOSE.
 
