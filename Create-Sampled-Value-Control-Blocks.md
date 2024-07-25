@@ -69,4 +69,11 @@ This wizard allows you to define all communication-related settings for the Samp
 3. `VLAN-ID`: Determines the virtual LAN ID to which the Sampled Value shall be limited.
 4. `VLAN-PRIORITY`: Sets the priority of the Sampled Value message, allowing prioritization of time-critical messages like trip signals over non-time-critical messages.
 
+**Data picker**
+
+To define the data set, a multi-select data picker is used on the last page of the create wizard. This allows you to select multiple data attributes at the same time. The example below picked the data attributes `instMag` and its quality information `q` from the data object `AmpSv`, the logical node `TCTR 1`, and the logical device `PowS_MeasPointI3ph1`.
+
+![image](https://github.com/user-attachments/assets/099c55ea-87c7-4374-9272-c798b4466d96)
+
+
 
