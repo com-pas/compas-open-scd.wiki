@@ -104,7 +104,7 @@
 
 #### 8.3.9 [Logical node type child DO](https://github.com/openscd/open-scd/wiki/Logical-node-type-child-DO)
 
-### 8.4 [Template generator based on NSD file](https://github.com/openscd/open-scd/wiki/Tempalte-Generator)
+### 8.4 [Template generator based on NSD file](https://github.com/openscd/open-scd/wiki/Template-Generator)
 
 ### 8.5 [Template updater based on NSD file](https://github.com/openscd/open-scd/wiki/Template-Updator)
 
