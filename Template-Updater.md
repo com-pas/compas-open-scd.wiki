@@ -25,7 +25,7 @@ The user can select data objects, data attributes or enumeration values, by clic
 Initially, the super tree is parsed from the NSD files and represents the namespace as is standardized in the IEC 61850. There are multiple ways on how the namespace can be extended to cover aspects of a PAC function that are not covered by the IEC 61850 namespace. Among those, adding user defined data objects is probably the most important one. A user can add a data object to all logical node classes so long the data object name is within the pattern restriction and so long the data object structures follows one of the standardized CDCs. 
 In this plugin you can add a data object clicking on the `Add Data Object` button. Such an imported data object is being added to the super set and from there on can be selected by the user to add to SCL file.
 
-<img width="283" alt="grafik" src="https://github.com/user-attachments/assets/1cb0bdc9-dcb9-44ee-b02f-92f3ce3c4686" />
+<img width="142" alt="grafik" src="https://github.com/user-attachments/assets/de7330dd-8d80-4a1b-bed7-26d990456b33" />
 
 
 ## Hashing
