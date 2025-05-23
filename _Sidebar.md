@@ -108,10 +108,6 @@
 
 ### 8.5 [Template updater based on NSD file](https://github.com/openscd/open-scd/wiki/Template-Updator)
 
-
-
-https://github.com/openscd/open-scd/wiki/Template-Updator
-
 ## 9. [IEC 104 section](https://github.com/openscd/open-scd/wiki/IEC-104-section)
 
 ## 10. [Functional naming](https://github.com/openscd/open-scd/wiki/Functional-Naming-Basics)
