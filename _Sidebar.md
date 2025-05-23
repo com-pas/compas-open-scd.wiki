@@ -86,8 +86,6 @@
 
 ### 8.3 [Wizard pages in template editor](https://github.com/openscd/open-scd/wiki/All-template-editor-wizards)
 
-### 8.4 [Template generator based on NSD file](https://github.com/openscd/open-scd/wiki/Tempalte-Generator)
-
 #### 8.3.1 [Enumeration type](https://github.com/openscd/open-scd/wiki/Enumeration-EnumType)
 
 #### 8.3.2 [Enumeration Value](https://github.com/openscd/open-scd/wiki/Enumeration-EnumVal)
@@ -105,6 +103,14 @@
 #### 8.3.8 [logical node type](https://github.com/openscd/open-scd/wiki/Logical-node-type-LNodeType)
 
 #### 8.3.9 [Logical node type child DO](https://github.com/openscd/open-scd/wiki/Logical-node-type-child-DO)
+
+### 8.4 [Template generator based on NSD file](https://github.com/openscd/open-scd/wiki/Tempalte-Generator)
+
+### 8.5 [Template updater based on NSD file](https://github.com/openscd/open-scd/wiki/Template-Updator)
+
+
+
+https://github.com/openscd/open-scd/wiki/Template-Updator
 
 ## 9. [IEC 104 section](https://github.com/openscd/open-scd/wiki/IEC-104-section)
 
