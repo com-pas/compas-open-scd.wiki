@@ -106,7 +106,7 @@
 
 ### 8.4 [Template generator based on NSD file](https://github.com/openscd/open-scd/wiki/Template-Generator)
 
-### 8.5 [Template updater based on NSD file](https://github.com/openscd/open-scd/wiki/Template-Updator)
+### 8.5 [Template updater based on NSD file](https://github.com/openscd/open-scd/wiki/Template-Updater)
 
 ## 9. [IEC 104 section](https://github.com/openscd/open-scd/wiki/IEC-104-section)
 
