@@ -86,7 +86,7 @@
 
 ### 8.3 [Wizard pages in template editor](https://github.com/openscd/open-scd/wiki/All-template-editor-wizards)
 
-### 8.4 [Template generator based on NSD file] (https://github.com/openscd/open-scd/wiki/Tempalte-Generator)
+### 8.4 [Template generator based on NSD file](https://github.com/openscd/open-scd/wiki/Tempalte-Generator)
 
 #### 8.3.1 [Enumeration type](https://github.com/openscd/open-scd/wiki/Enumeration-EnumType)
 
