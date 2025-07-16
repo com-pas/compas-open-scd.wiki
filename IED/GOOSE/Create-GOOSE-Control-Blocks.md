@@ -1,63 +1,18 @@
-**Open create wizard**
+**Create GSEControl element**
 
-To access the GOOSE Control Block, follow these steps:
+The publisher plugin maintained in the OpenSCD organization and part of many distributions is the best tools to do this job. In the OpenSCD distribution, you can find this editor plugin under the name `Publisher`.
+To create a `GSEControl` element, navigate to the `GOOSE` radio button (left upper corner) to open the GSEControl editor. Here you can see on the left hand side all existing GOOSE control blocks in the file, sorted by the IEDs. You can filter to find the GSEControl as well as IED or other elements that are on the path of the report. 
 
-1. Navigate to the **Substation** editor.
-2. Click on the **G** icon button in the upper right corner.
-3. Click on **GOOSE+**.
-4. Select the `IED` where you want to store the GOOSE.
+Next to the inactive IED list item, you can see the `Add GSEContro` button. When you click on it, a new report control is created, with a dummy name and without any user content.
 
-Alternatively:
+<img width="1338" height="573" alt="grafik" src="https://github.com/user-attachments/assets/be9b969e-2f1e-4b6a-8213-3f13e26c119a" />
 
-1. Navigate to the **Substation** editor.
-2. Click on one of the IEDs in the editor.
-3. Click on the **G** action icon.
-4. Click on **GOOSE+**.
+From there on, you can edit the GSEControl control in the same way is with an existing report control element as described here [edit report](https://github.com/openscd/open-scd/wiki/Edit-GOOSE-Control-Blocks)
 
-> NOTE: The `GSEControl` element, its child elements, and its referenced `DataSet` element are saved to the first `LN0` element in the selected `IED`.
+**Add data set:**
 
-&nbsp;
+<img align="right" width="28" height="29" alt="grafik" src="https://github.com/user-attachments/assets/57011180-8ff8-441f-ba59-d31630d2e059" />
 
-This create wizard consists of three pages. All pages must be completed correctly to add the GOOSE Control Block and its DataSet to the SCL. You can navigate between the pages using the buttons in the footer.
+A new GOOSE is not linked to any data set, yet (`datSet` is not existing). You can add a new data set to the GOOSE in the data set pane 
+Similar to a new GSEControl element, the data set with minimum information is added, and you can then manipulate the data set as described [Edit Data Set](https://github.com/openscd/open-scd/wiki/Craete-Data-Set).
 
-> NOTE: The **Save** button, which adds the GOOSE Control Block to the SCL, is on the last page.
-
-&nbsp;
-
-**GSEControl page**
-
-<img align="right" width="200" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182394365-fd4198ed-1775-440d-a4e7-a6d0bc8ee4d4.png">
-
-This page contains a set of settings the server needs to have to be able to generate a GOOSE:
-
-- `name`: The main identifier for the GOOSE within the SCL. The name must be unique for all `GSEControl` elements in the same parent element, influencing the GOOSE Control Block reference.
-- `desc`: An optional string describing the `GSEControl` element.
-- `type`: Indicates whether this control block is a `GOOSE` or `GSSE` type. The later one is deprecated!
-- `appID`: A unique identifier for the GOOSE.
-- `fixedOffs`: Allows to specify the type of encoding for the GOOSE. For more information, see IEC 61850-8-1.
-- `securityEnabled`: Specifies the type of security measures the GOOSE has: encryption and/or signature or none of the two.
-
-&nbsp;
-
-<img width="300" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182394792-72f37d6d-8e7b-4411-bf88-693ca6a85274.png">
-
-**Communication page**
-
-This page allows defining all communication-related settings for the GOOSE. This information is saved to the `Communication` section.
-
-1. `MAC-Address`: The destination MAC address of the GOOSE.
-2. `APPID`: The APPID of the GOOSE. This is recommended to be unique thoughout the complete project.
-3. `VLAN-ID`: The virtual LAN ID the GOOSE shall be limited to.
-4. `VLAN-PRIORITY`: The priority of the GOOSE message. Can be used to prioritize time-critical messages like trip signals over non-time-critical messages.
-5. `MinTime`: The minimum time between two occurring GOOSEs when, for example, a trip occurs.
-6. `MaxTime`: The maximum time between two occurring GOOSEs in case there is not trip.
-
-**Data picker**
-
-To define the data set, a multi-select data picker is used on the last page of the create wizard. This allows you to select multiple data attributes at the same time. The example below picked the data attributes `general` and its quality information `q` from the data object `Op`, the logical node `IP_ PTOC 1`, and the logical device `ConvSS_DistProt_5051BackUpOC`.
-
-![grafik](https://user-images.githubusercontent.com/66802940/182411370-0be711b6-3daa-43b1-9ec3-4d7f6eb115d0.png)
-
-> NOTE: If no data is picked, the `DataSet` is still created but is empty! You can add data using the edit wizard in a later stage.
-
-&nbsp;
