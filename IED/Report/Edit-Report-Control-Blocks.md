@@ -5,13 +5,13 @@ The configuration of Reports, or more precisely Report Control Blocks, is done o
 
 **Editing Report**
 
-When it comes to editing Reports in OpenSCD, the configuration of ReportControl elements is facilitated through what is referred to as wizards. Four combined wizards are available to enable the editing of Reports.
+When it comes to editing Reports in OpenSCD, the configuration of ReportControl elements is facilitated through an editor plugin called PUBLISHER. The plugin is structured into four panes each for each aspect of the Reports.
 
-<img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182157943-1d633d14-ec6d-4660-b4f6-2035af2b3279.png">
+<img width="1344" height="621" alt="grafik" src="https://github.com/user-attachments/assets/c5b48036-58a9-41d6-84d9-152902b77bbb" />
 
 &nbsp;
 
-The Edit wizard or Create wizard page for the `ReportControl` element itself provides the ability to set various attributes, including:
+The pane for the `ReportControl` element itself provides the ability to set various attributes, including:
 
    - `name`: The main identifier for the Report within the SCL. The name must be unique for all `ReportControl` element in the same parent element.
    - `desc`: An optional string describing the `ReportControl` element
@@ -29,10 +29,10 @@ To apply changes to any of these attributes, you need to click on the Save butto
 
 **Editing Trigger Options**
 
-<img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182178318-64a70504-0c15-4ddb-ac7e-ad7a1299b1f3.png">
+<img align="right" width="300" alt="grafik" src="https://github.com/user-attachments/assets/34d2efba-665a-4552-a039-858acdeca8d5">
 
 
-The wizard for the Reports child element `TrgOps` (Trigger Options) enables the definition of how a Report is triggered once activated. Here are the options:
+The pane for the Reports child element `TrgOps` (Trigger Options) enables the definition of how a Report is triggered once activated. Here are the options:
 
 1. `dchg`: A report is sent if any data in the dataset changes in the data model. For example, if the trip signal of a protection function changes from false to true.
 2. `qchg`: A report is sent if the quality of any of the data changes. Quality is a bit string that specifies the current quality of information and allows indicators on the quality reason. This setting is effective only if the quality information is part of the dataset.
@@ -45,10 +45,9 @@ The wizard for the Reports child element `TrgOps` (Trigger Options) enables the 
 
 **Editing Optional Fields**
 
-<img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182181029-537688ce-6018-4f3a-8454-11e9c0a2505e.png">
+<img align="right" width="250" src="https://github.com/user-attachments/assets/88180a3f-e0e6-4b95-8767-f397b745ce13">
 
-
-The wizard for Reports' child element `OptFields` (Optional Fields) allows the definition of extra information that the Report message includes in addition to the data itself. Here are the options:
+The pane for Reports' child element `OptFields` (Optional Fields) allows the definition of extra information that the Report message includes in addition to the data itself. Here are the options:
 
 1. `seqNum`: Represents the sequence number of the Report message. Each time a new Report is generated, the sequence number is incremented.
 2. `timeStamp`: Indicates the timestamp when the Report message was generated.
@@ -67,16 +66,4 @@ The wizard for Reports' child element `OptFields` (Optional Fields) allows the d
 
 &nbsp;
 
-**Navigating between wizard**
-
-<img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182178064-c629d7f3-2bc5-464b-8069-88f0f8680d42.png">
-
-Each wizard represents one element in the SCL. To navigate between them, click on the **more vert** icon button on the upper left corner. The pop-up menu shows various choices.
-
-1. Remove the `ReportControl` element, including all its child elements: `TrgOps`, `OptFields`, and `RptEnabled`.
-   > NOTE: If the referenced `DataSet` element is exclusively referenced to this Report, it will be removed as well.
-2. Open the data set wizard for the `DataSet` referenced to this Report.
-3. Open the trigger options wizard.
-4. Open the optional fields wizard.
-5. Allow deep copying of the Report to other IEDs.
 
