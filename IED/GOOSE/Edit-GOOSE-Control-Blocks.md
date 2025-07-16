@@ -5,13 +5,15 @@ The configuration of GOOSEs, or more precisely, GOOSE Blocks, is done on the SCL
 
 **Editing GOOSEs**
 
-In OpenSCD, `GSEControl` elements are configured using so-called wizards. There are three wizards combined that allow editing of GOOSE.
+In OpenSCD, `GSEControl` elements are configured using the publisher plugin. The plugin is structured in three panes allowing to editing the GOOSE.
 
-<img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182388141-9818dc40-9d27-4fd1-bc24-a9f78b0f1304.png">
+<img width="1340" height="587" alt="grafik" src="https://github.com/user-attachments/assets/965773d7-436d-4ae3-b13f-a8dceda3c7fd" />
 
 &nbsp;
 
-The wizard contains a set of setting allocated in the `GSEControl` element:
+**GSEControl pane**
+
+The pane contains a set of setting allocated in the `GSEControl` element:
 
 - `name`: The main identifier for the GOOSE within the SCL. It must be unique for all `GSEControl` elements in the same parent element and influences the GOOSE Control Block reference.
 - `desc`: An optional string describing the `GSEControl` element.
@@ -20,13 +22,14 @@ The wizard contains a set of setting allocated in the `GSEControl` element:
 - `fixedOffs`: Allows specifying the type of encoding for the GOOSE. Refer to IEC 61850-8-1 for more information.
 - `securityEnabled`: Specifies the type of security measures the GOOSE has: encryption and/or signature, or none of the two.
 
+<img align="right" width="200" alt="grafik" src="https://github.com/user-attachments/assets/b7d26e7d-056d-411d-bbc3-8e0d10495d8b" />
+
+
 To modify any of these attributes, click on the **Save** button within the wizard.
 
 &nbsp;
 
 **Communication page**
-
-<img width="250" alt="grafik"  src="https://user-images.githubusercontent.com/66802940/182598880-546ded95-63a4-429c-9ae1-24600e4e8500.png">
 
 This page allows you to do define all communication-related setting for the GOOSE. This information is then saved to the `Communication` section.
 
@@ -39,19 +42,3 @@ This page allows you to do define all communication-related setting for the GOOS
 
 &nbsp;
 
-**Editing data set (DataSet)**
-
-> See data set wizard
-
-&nbsp;
-
-**Navigating between wizard**
-
-<img align="right" width="150" src="https://user-images.githubusercontent.com/66802940/182599062-dd5b6cbe-f530-4086-b364-a720968a85cf.png">
-
-Each wizard represents one element in the SCL. To navigate between them, click on the **more vert** icon button on the upper-left corner. The pop-up menu will display various choices.
-
-1. Remove the `GSEControl` element
-   > NOTE: If the referenced `DataSet` element is exclusively linked to this GOOSE, it will also be removed.
-2. Open the data set wizard for the `DataSet` referenced by this GOOSE.
-3. Open the communication wizard.
