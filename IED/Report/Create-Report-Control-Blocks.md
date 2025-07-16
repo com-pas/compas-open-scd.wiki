@@ -1,32 +1,15 @@
-**Open create wizard**
+**Create Report Control element**
 
-To access the Report Control Block, follow these steps:
+The publisher plugin maintained in the OpenSCD organization and part of many distributions is the best tools to do this job. In the OpenSCD distribution, you can find this editor plugin under the name `Publisher`.
+To create a `ReportControl` element, navigate to the Report radio button (left upper corner) to open the report control editor. Here you can see on the left hand side all existing report control blocks in the file, sorted by the IEDs. You can filter to find the report control as well as IED or other elements that are on the path of the report. 
 
-Option 1:
-1. Navigate to the **Substation** editor.
-2. Click on the **R** icon button located in the upper left corner.
-3. Select **Report+**.
-4. Choose the desired `IED` you wish to store the Report in.
+<img width="1334" height="602" alt="grafik" src="https://github.com/user-attachments/assets/b8d9191e-4e51-419a-9ac7-cf0618aa4ec9" />
 
-Option 2:
-1. Navigate to the **Substation** editor.
-2. Click on one of the IEDs in the editor.
-3. Click on the **R** action icon.
-4. Click on **Report+**.
+Next to the inactive IED list item, you can see the `Add Report Control` button. When you click on it, a new report control is created, with a dummy name and without any 
 
-> NOTE: The `ReportControl` element, along with its child elements and the referenced `DataSet` element, are saved to the first `LN0` element within the selected `IED`.
+<img width="1352" height="559" alt="grafik" src="https://github.com/user-attachments/assets/86620260-f07b-4e10-88d0-464f51254b2f" />
 
-&nbsp;
-
-This creation wizard comprises four pages. All pages must be completed accurately to add the Report Control Block and its DataSet to the SCL. You can move between the pages using the buttons in the footer.
-
-> NOTE: The **Save** button, which adds the Report Control Block to the SCL, is located on the last page.
-
-&nbsp;
-
-<img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182343605-46ba8e68-b264-4d75-a065-2010554c7271.png">
-
-**ReportControl page**
+**ReportControl pane**
 
 This page contains a set of settings required by the server to generate a Report:
 
@@ -48,24 +31,24 @@ This page contains a set of settings required by the server to generate a Report
 
 &nbsp;
 
-**Trigger Options page**
+**Trigger Options pane**
 
-<img align="right" width="300" alt="grafik" src="https://user-images.githubusercontent.com/66802940/182343937-266818b7-8894-42fe-99d5-3b559ea89218.png">
+<img align="right" width="300" alt="grafik" src="https://github.com/user-attachments/assets/34d2efba-665a-4552-a039-858acdeca8d5">
 This page allows do define how a Report is triggered once activated.
 
 1. `dchg`: A report is sent if any data in the dataset changes in the data model. For example, if the trip signal of a protection function changes from false to true.
 2. `qchg`: A report is sent if the quality of any data changes. Quality is a bit string that allows specifying the current quality of information and also allows having indicators on the quality reason. The quality information must be part of the dataset; otherwise, this setting has no effect.
 3. `dupd`: Some data can be triggered on data update in addition to data change. This is often the case for measurement information. For instance, if you want to track a secondary voltage measurement that is nominally 100 V, you may not see any changes in the tracked secondary voltage, but you may still want to receive updates from time to time. This trigger is active whenever the value is updated in the data model, regardless of whether the value itself has changed.
-4. `period`: If set to true, it triggers the report periodically depending on the `intgPd` attribute in the parent `ReportControl`. 
+4. `period`: If set to true, it triggers the report periodically, depending on the `intgPd` attribute in the parent `ReportControl`. 
    > NOTE: If `period` is set to true but `intgPd` is set to 0, the trigger condition is disabled.
 5. `gi`: Stands for general interrogation and allows actively triggering report generation only. It simulates a master-slave behavior, which the Report services try to avoid.
 
 
 &nbsp;
 
-**Optional Fields page**
+**Optional Fields pane**
 
-<img align="right" width="250" src="https://user-images.githubusercontent.com/66802940/182344346-7c36c46c-72d3-433d-a274-1f76b4210e08.png">
+<img align="right" width="250" src="https://github.com/user-attachments/assets/88180a3f-e0e6-4b95-8767-f397b745ce13">
 
 This page allows you to define additional information included in the Report message, beyond the data itself:
 
@@ -81,6 +64,19 @@ This page allows you to define additional information included in the Report mes
 
 
 &nbsp;
+
+**Data Set pane:**
+
+
+<img align="right" width="265" height="458" alt="grafik" src="https://github.com/user-attachments/assets/8518d461-b920-4d69-a692-1f031c932f3d" />
+<img align="right" width="37" height="37" alt="grafik" src="https://github.com/user-attachments/assets/f30f1936-3dda-485c-97b8-b07e3d367120" />
+
+Each report control block is linked to a data set - the data that is sent over the wire. You can link the report control with another data set so long it is in the same parent element. While changing the data set, background checks do manage to keep the file valid in case the data has been part of nay subscription.
+
+When a report control block is not linked to a data set, you can also create a new data set element. This commens with unique name but empty data content (`FCDA`). With the buttons `Add data attribute` or `Add data object` you can add either functional contrained data attributes or functional constrained data.
+
+ 
+
 
 
 **Data Picker**
