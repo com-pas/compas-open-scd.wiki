@@ -60,7 +60,7 @@
 
 #### 6.4.1 [Edit Data Sets](https://github.com/openscd/open-scd/wiki/Edit-Data-Sets)
 
-### 6.4.2 [Create Data Set] (...)
+### 6.4.2 [Create Data Set] ([...](https://github.com/openscd/open-scd/wiki/Craete-Data-Set))
 
 ### 6.5 [Subscribing](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
 
