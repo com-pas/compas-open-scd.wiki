@@ -46,8 +46,6 @@
 
 #### 6.1.2 [Edit Report Control Blocks](https://github.com/openscd/open-scd/wiki/Edit-Report-Control-Blocks)
 
-#### 6.1.3 [Connect Report Control Blocks with ClientLN](https://github.com/openscd/open-scd/wiki/ClientLN)
-
 ### 6.2 [GOOSE](https://github.com/openscd/open-scd/wiki/Generic-Substation-Event-Basics)
 
 #### 6.2.1 [Create GOOSE Control Blocks](https://github.com/openscd/open-scd/wiki/Create-GOOSE-Control-Blocks)
