@@ -54,8 +54,6 @@
 
 ### 6.3 [Sampled Values](https://github.com/openscd/open-scd/wiki/Sampled-Values-Basics)
 
-#### 6.3.1 [Create Sampled Value Control Blocks](https://github.com/openscd/open-scd/wiki/Create-Sampled-Value-Control-Blocks)
-
 #### 6.3.2 [Edit Sampled Value Control Blocks](https://github.com/openscd/open-scd/wiki/Edit-Sampled-Value-Control-Blocks)
 
 ### 6.4 [Subscribing](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
