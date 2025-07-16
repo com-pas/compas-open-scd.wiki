@@ -56,11 +56,17 @@
 
 #### 6.3.2 [Edit Sampled Value Control Blocks](https://github.com/openscd/open-scd/wiki/Edit-Sampled-Value-Control-Blocks)
 
-### 6.4 [Subscribing](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
+### 6.4 Data Sets
 
-### 6.5 [Importing IEDs](https://github.com/openscd/open-scd/wiki/Import-IEDs)
+#### 6.4.1 [Edit Data Sets](https://github.com/openscd/open-scd/wiki/Edit-Data-Sets)
 
-### 6.6 [Update subscriber info in SCL](https://github.com/openscd/open-scd/wiki/Update-subscriber-info)
+### 6.4.2 [Create Data Set] (...)
+
+### 6.5 [Subscribing](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
+
+### 6.6 [Importing IEDs](https://github.com/openscd/open-scd/wiki/Import-IEDs)
+
+### 6.7 [Update subscriber info in SCL](https://github.com/openscd/open-scd/wiki/Update-subscriber-info)
 
 ## 7. [Communication section](https://github.com/openscd/open-scd/wiki/Communication-Basics)
 
