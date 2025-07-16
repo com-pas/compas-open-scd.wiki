@@ -4,15 +4,16 @@ The configuration of Sampled Values, or more precisely Sampled Value Blocks, is 
 2. `SampledValueControl` and its referenced `DataSet` must have the same parent.
 3. `SMV` can only exist if the access point (`ConnectedAP`) of the server is connected to a sub-network (`SubNetwork`) in the `Communication` section.
 
-**Editing Sampled Values**
-
-In OpenSCD, `SampledValueControl` elements are configured using so-called wizards. There are three wizards combined that allow the editing of Sampled Value Control Blocks.
-
-<img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183037382-03113028-29f7-4e73-ba02-1bff38fc7344.png">
-
 &nbsp;
 
-The wizard contains a set of settings allocated in the element `SampledValueControl`:
+**Editing Sampled Values**
+
+In OpenSCD, `SampledValueControl` elements are configured using the publisher pluging. There are three panes combined allowing the editing of Sampled Value Control Blocks.
+
+<img width="1341" height="629" alt="grafik" src="https://github.com/user-attachments/assets/f6979647-946b-46e4-b262-7986e951f8fc" />
+
+
+The pane contains a set of settings allocated in the element `SampledValueControl`:
 
 - `name`: The main identifier for the Sampled Value within the SCL. It must be unique for all `SampledValueControl` elements in the same parent element and influences the Sampled Value Control Block reference.
 - `desc`: An optional string describing the `SampledValueControl` element.
@@ -27,9 +28,9 @@ To change any of the attributes, click on the **Save** button within the wizard.
 
 &nbsp;
 
-**Editing the Optional information page**
+**Editing the Optional information pane**
 
-<img width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183042678-a6ec19b1-4b26-4681-891c-3b3d658092be.png">
+<img align="right" width="300" alt="grafik" src="https://github.com/user-attachments/assets/f67f4590-4bd9-436b-ae26-2f968fd1366f" />
 
 This wizard enables the configuration of optional behaviors for the sampled value stream.
 
@@ -41,9 +42,9 @@ This wizard enables the configuration of optional behaviors for the sampled valu
 
    &nbsp;
 
-   <img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183041967-68d158b7-62c4-4aa2-90c1-b0f52bbf2232.png">
-
 **Communication page**
+ <img align="right" width="300" alt="grafik" src="https://github.com/user-attachments/assets/a0896b43-8d3c-4ea0-99bd-c31da9da5cbe" />
+
 
 This wizard allows you to define all communication-related settings for the Sampled Value. This information is saved in the `Communication` section, more precisely in the element `SMV`.
 
@@ -54,18 +55,5 @@ This wizard allows you to define all communication-related settings for the Samp
 
    &nbsp;
 
-**Editing data set (DataSet)**
 
-> See data set wizard
 
-&nbsp;
-
-<img align="right" width="250" alt="grafik" src="https://user-images.githubusercontent.com/66802940/183048016-bbf17f11-20a3-4871-8439-36ca1b8a6005.png">
-
-**Navigating between wizard**
-
-Each wizard represents one element in the SCL. To navigate between them, click on the **more vert** icon button in the upper-left corner. The pop-up menu display various choices.
-
-1. Remove the `SampledValueControl` element. If its referenced data set is exclusively linked to this control block, it will be removed as well.
-2. Open the data set wizard for the `DataSet` referenced by this Sampled Value.
-3. Open the communication wizard.
