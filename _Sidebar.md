@@ -62,7 +62,9 @@
 
 #### 6.4.2 [Create Data Set](https://github.com/openscd/open-scd/wiki/Craete-Data-Set)
 
-### 6.5 [Subscribing](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
+### 6.5 [Subscribing (ICT Binding)](https://github.com/openscd/open-scd/wiki/Subscriber-basics)
+
+## 6.6 [Subscribing (Later Binding)](https://github.com/openscd/open-scd/wiki/Subscribe-Later-Binding)
 
 ### 6.6 [Importing IEDs](https://github.com/openscd/open-scd/wiki/Import-IEDs)
 
