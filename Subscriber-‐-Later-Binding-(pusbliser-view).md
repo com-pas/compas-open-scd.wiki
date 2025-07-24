@@ -8,16 +8,15 @@ Change between GOOSE and SV using the <img width="53" height="53" alt="grafik" s
 
 To subscribe:
 
-. Click on a published FCDA in the left column
-. Click on an External Reference in the right column, under the heading "Available to subscribe"
-. When a subscription is done a supervision is automatically allocated unless this option is disabled (see <<Settings>>)
-A small heart-beat icon image:supervision.png[width=25] is shown and details of the supervision are shown (also shown when hovering over the icon)
-. On the right of each FCDA a number shows the total subscriptions to that FCDA within the file
+- Click on a published FCDA in the left column
+- Click on an External Reference in the right column, under the heading "Available to subscribe"
+- When a subscription is done a supervision is automatically allocated unless this option is disabled (Settings). A small heart-beat icon image:supervision.png[width=25] is shown and details of the supervision are shown (also shown when hovering over the icon)
+- On the right of each FCDA a number shows the total subscriptions to that FCDA within the file
 
 To unsubscribe:
 
-. Click on a published FCDA in the left column
-. Click on an External Reference in the right column, under the heading "Subscribed"
+- Click on a published FCDA in the left column
+- Click on an External Reference in the right column, under the heading "Subscribed"
 
 ## Invalid or Missing Subscriptions
 
@@ -45,16 +44,12 @@ If using add-on plugins to provide manufacturer-specific functionality, it can b
 
 
 
-Subscribed data can be filtered by _Unspecified service types_. 
-Both GOOSE and SV traffic when configured have a `serviceType` or `pServT` attribute which specified GOOSE or SV traffic. It is an optional field and can be missing.
-For some devices it may be useful to ignore traffic without a service type.
-
-* _Non-matching preconfigured_.
+Subscribed data can be filtered by 
+- _Unspecified service types_. Both GOOSE and SV traffic when configured have a `serviceType` or `pServT` attribute which specified GOOSE or SV traffic. It is an optional field and can be missing. For some devices it may be useful to ignore traffic without a service type
+- _Non-matching preconfigured_.
 Where preconfigured types are used, any types which don't match are hidden when this option is enabled instead of being shown as disabled.
 
 ## Sorting
-
-
 
 Within the publishing view, published data can be sorted by:
 - Data Model - the order of the file
