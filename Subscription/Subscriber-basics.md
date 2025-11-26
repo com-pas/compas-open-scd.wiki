@@ -24,7 +24,7 @@ OpenSCD offers three basic subscription plugins for `GOOSE` and three for `SMV`,
 
 **Connecting Complete GOOSE/SMV**
 
-> NOTE: See [subscribe to GOOSE](https://github.com/openscd/open-scd/wiki/Subscribe-complete-GOOSE) or [subscribe to sampled value stream](https://github.com/openscd/open-scd/wiki/Subscribe-complete-SMV) to see how to do this with OpenSCD
+> NOTE: See [subscribe to GOOSE](https://github.com/com-pas/compas-open-scd/wiki/Subscribe-complete-GOOSE) or [subscribe to sampled value stream](https://github.com/com-pas/compas-open-scd/wiki/Subscribe-complete-SMV) to see how to do this with OpenSCD
 
 In this scenario, OpenSCD generates one `ExtRef` in the receiving IED for every data point transmitted via `GOOSE`/`SMV`. This allocation occurs within the first logical device of the logical node `LN0`. Let's delve into an example concerning `GOOSE` below. Here, two `ExtRef` instances are created, each corresponding to one of the `FCDA` elements within the `DataSet` linked to either the GOOSE control block or `GSEControl`. These `FCDA` elements share common attributes that define the reference to the data point in the data model: `ldInst`, `prefix`, `lnClass`, `lnInst`, `doName`, and `daName`. Furthermore, the name of the sending IED is included in the `ExtRef`. The remaining attributes serve to identify the control block to which the `FCDA` elements are connected or carried by.
 

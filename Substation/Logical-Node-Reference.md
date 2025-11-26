@@ -1,6 +1,6 @@
 &nbsp;
 
-Logical node references are not visible as long as the function structure is filtered. (see [Function](https://github.com/openscd/open-scd/wiki/Function) for more detail). Once the function structure is visible, logical node references are displayed using the first letter of the logical node class, such as **P** for protection or **C** for control. Each element is accompanied by an action icon. Clicking on this icon reveals available actions, including edit, duplicate, and remove.
+Logical node references are not visible as long as the function structure is filtered. (see [Function](https://github.com/com-pas/compas-open-scd/wiki/Function) for more detail). Once the function structure is visible, logical node references are displayed using the first letter of the logical node class, such as **P** for protection or **C** for control. Each element is accompanied by an action icon. Clicking on this icon reveals available actions, including edit, duplicate, and remove.
 
 
 **Edit Logical Node Reference**

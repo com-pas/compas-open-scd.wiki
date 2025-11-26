@@ -66,7 +66,7 @@ Still, the validator will complain because the `cdc` attribute is empty but requ
 2. Type in _ENS_ into the **cdc** field.
 3. Click **Save**.
 
-Now we're nearly done. We just need to define a `DOType`, which must be of a `DPC` common data class. To reduce complexity, you can create a [status-only DPC type](https://github.com/openscd/open-scd/wiki/Create-status-only-DPC). For the full experience, you can create a [sbo-with-enhanced-security DPC](https://github.com/openscd/open-scd/wiki/Create-sbw-with-enchanced-security-DPC)
+Now we're nearly done. We just need to define a `DOType`, which must be of a `DPC` common data class. To reduce complexity, you can create a [status-only DPC type](https://github.com/com-pas/compas-open-scd/wiki/Create-status-only-DPC). For the full experience, you can create a [sbo-with-enhanced-security DPC](https://github.com/com-pas/compas-open-scd/wiki/Create-sbw-with-enchanced-security-DPC)
 
 
 Finally, we are at a stage to create the `LNodeType` with `lnClass` `CSWI`.

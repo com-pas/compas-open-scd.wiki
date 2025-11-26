@@ -9,10 +9,10 @@ For the `DAType`, things become a bit more complex. Here, child elements might b
 The complexity escalates further when dealing with `DOType` and `LNodeType`. Here, the theoretical possibilities and complexity also grow. What does this mean for OpenSCD? We cannot provide every possible combination for every data defined within the namespace of IEC 61850. This would result in an excessively large XML file that would be difficult to navigate. Instead, we offer the most common and most general types used by most users.
 
 You can add all types from the template database:
-- [LNodeType](https://github.com/openscd/open-scd/wiki/Add-LNodeType-from-templates)
-- [DOType](https://github.com/openscd/open-scd/wiki/Add-DOType-from-templates)
-- [DAType](https://github.com/openscd/open-scd/wiki/Add-DAType-from-templates)
-- [EnumType](https://github.com/openscd/open-scd/wiki/Add-EnumType-from-templates)
+- [LNodeType](https://github.com/com-pas/compas-open-scd/wiki/Add-LNodeType-from-templates)
+- [DOType](https://github.com/com-pas/compas-open-scd/wiki/Add-DOType-from-templates)
+- [DAType](https://github.com/com-pas/compas-open-scd/wiki/Add-DAType-from-templates)
+- [EnumType](https://github.com/com-pas/compas-open-scd/wiki/Add-EnumType-from-templates)
 
 However, we suggest starting with the `LNodeType`. This automatically adds a valid element to your project, reduces the chance of errors, and provides the minimum required element in your `DataTypeTemplates` section.
 

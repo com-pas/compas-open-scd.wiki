@@ -26,7 +26,7 @@ The algorithm is based on structuring logical nodes in the substation section us
 
 !!! The input for the automated IED creation is the function structure in the substation. Therefore, it's essential to ensure that the SCL file contains:
 
-- [existing function(s) in the Substation section](https://github.com/openscd/open-scd/wiki/Function)
+- [existing function(s) in the Substation section](https://github.com/com-pas/compas-open-scd/wiki/Function)
 
 To utilize the automated specification IED creation:
 

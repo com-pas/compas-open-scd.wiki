@@ -65,4 +65,4 @@ Can you infer its purpose? Would you be able to do so if these elements had been
 > Note: The logical device element (`LDevice`) in the IED serves a similar purpose to the function structure in the substation section. It is intended to organize logical nodes into groups. Consequently, the function structure can be transformed into logical devices. OpenSCD facilitates this transformation using [Create SPECIFICATION IED]().
 
 **Create function structure in OpenSCD**
-[Manipulate function type elements with OpenSCD](https://github.com/openscd/open-scd/wiki/Function)
+[Manipulate function type elements with OpenSCD](https://github.com/com-pas/compas-open-scd/wiki/Function)

@@ -11,19 +11,19 @@ This hierarchical structure is defined in the `DataTypeTemplates` section of an 
 
 This complexity can be challenging for beginners to grasp. To assist users, especially those unfamiliar with this aspect of the standard, such as 7-4, 7-3, 8-1, OpenSCD offers templates, which serve as a pre-defined data model. These templates include a wide range of logical node classes with proper references to `DOType`, `DAType` and `EnumType`.
 
-You can check if OpenSCD has a template for a required logical node class in the **Add LNodeType** wizard (under Pre-defined lnClasses from templates). For more details, please refer to [start from templates](https://github.com/openscd/open-scd/wiki/Start-from-template).
+You can check if OpenSCD has a template for a required logical node class in the **Add LNodeType** wizard (under Pre-defined lnClasses from templates). For more details, please refer to [start from templates](https://github.com/com-pas/compas-open-scd/wiki/Start-from-template).
 
 
-If this option is disabled, you will need to start the precess [from scratch](https://github.com/openscd/open-scd/wiki/Start-from-scratch)
+If this option is disabled, you will need to start the precess [from scratch](https://github.com/com-pas/compas-open-scd/wiki/Start-from-scratch)
 
 Additionally, you can read/manipulate any element and their attributes using the wizards provided.
 
-- [LNodeType](https://github.com/openscd/open-scd/wiki/Logical-node-type-LNodeType)
-- [DO](https://github.com/openscd/open-scd/wiki/Logical-node-type-child-DO)
-- [DOType](https://github.com/openscd/open-scd/wiki/Data-object-type-DOType)
-- [SDO](https://github.com/openscd/open-scd/wiki/Data-object-type-child-SDO)
-- [DA](https://github.com/openscd/open-scd/wiki/Data-object-type-child-DA)
-- [DAType](https://github.com/openscd/open-scd/wiki/Data-attribute-type-DAType)
-- [BDA](https://github.com/openscd/open-scd/wiki/Data-attribute-type-child-BDA)
-- [EnumType](https://github.com/openscd/open-scd/wiki/Enumeration-EnumType)
-- [EnumVal](https://github.com/openscd/open-scd/wiki/Enumeration-EnumVal)
+- [LNodeType](https://github.com/com-pas/compas-open-scd/wiki/Logical-node-type-LNodeType)
+- [DO](https://github.com/com-pas/compas-open-scd/wiki/Logical-node-type-child-DO)
+- [DOType](https://github.com/com-pas/compas-open-scd/wiki/Data-object-type-DOType)
+- [SDO](https://github.com/com-pas/compas-open-scd/wiki/Data-object-type-child-SDO)
+- [DA](https://github.com/com-pas/compas-open-scd/wiki/Data-object-type-child-DA)
+- [DAType](https://github.com/com-pas/compas-open-scd/wiki/Data-attribute-type-DAType)
+- [BDA](https://github.com/com-pas/compas-open-scd/wiki/Data-attribute-type-child-BDA)
+- [EnumType](https://github.com/com-pas/compas-open-scd/wiki/Enumeration-EnumType)
+- [EnumVal](https://github.com/com-pas/compas-open-scd/wiki/Enumeration-EnumVal)

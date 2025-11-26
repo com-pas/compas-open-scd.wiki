@@ -14,4 +14,4 @@ This will add a new minimal data set with a unique name and empty data. You can 
 - removing data
 - changing the order of data
 
-as described here  [edit data sets](https://github.com/openscd/open-scd/wiki/Edit-Data-Sets).
+as described here  [edit data sets](https://github.com/com-pas/compas-open-scd/wiki/Edit-Data-Sets).
