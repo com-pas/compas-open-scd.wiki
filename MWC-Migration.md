@@ -24,3 +24,22 @@ We intend to migrate from MWC (Material Web Components) to oscd-ui components (h
   <span slot="end">Stuff at the end</span>
 </oscd-list-item>
 ```
+
+## mwc-icon-button-toggle
+```
+<mwc-icon-button-toggle"
+  on
+  onIcon="keyboard_arrow_up"
+  offIcon="keyboard_arrow_down"
+  @click=${() => this.doStuff()}
+>
+</mwc-icon-button-toggle>
+```
+
+```
+<oscd-icon-button toggle selected @click=${() => doStuff()}>
+  <oscd-icon>keyboard_arrow_up</oscd-icon>
+  <oscd-icon slot="selected">keyboard_arrow_down</oscd-icon>
+</oscd-icon-button>
+```
+
