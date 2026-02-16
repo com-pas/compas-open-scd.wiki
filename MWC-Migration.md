@@ -1,4 +1,4 @@
-We intend to migrate from MWC (Material Web Components) to oscd-ui components (https://github.com/OMICRONEnergyOSS/oscd-ui). Here is a list of changes in the API that might be useful for migratings plugins.
+We intend to migrate from MWC (Material Web Components) to oscd-ui components (https://github.com/OMICRONEnergyOSS/oscd-ui). Here is a list of changes in the API that might be useful for migrating plugins.
 
 ## mwc-icon-button
 ```
@@ -35,7 +35,7 @@ We intend to migrate from MWC (Material Web Components) to oscd-ui components (h
 >
 </mwc-icon-button-toggle>
 ```
-
+->
 ```
 <oscd-icon-button toggle selected @click=${() => doStuff()}>
   <oscd-icon>keyboard_arrow_up</oscd-icon>
