@@ -95,3 +95,22 @@ Slot renamed from `meta` to `end`.
 </<oscd-filled-text-field>
 ```
 
+## mwc-switch
+Attribute `checked` renamed to `selected`. Use `<label>` instead of `<mwc-formfield>` for the label.
+```
+<mwc-formfield label=${labelValue}>
+  <mwc-switch
+    ?checked=${value}>
+  </mwc-switch>
+</mwc-formfield>
+```
+->
+```
+<label>
+  <oscd-switch
+    ?selected=${value}>
+  </oscd-switch>
+  ${labelValue}
+</label>
+```
+
