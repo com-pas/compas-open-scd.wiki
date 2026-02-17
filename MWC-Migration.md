@@ -76,3 +76,22 @@ Slot renamed from `meta` to `end`.
 </oscd-icon-button>
 ```
 
+## mwc-textarea
+`mwc-textarea` replaced by `oscd-filled-text-field` with type `textarea` attribute.
+```
+<mwc-textarea
+  label="Label"
+  rows="2"
+  cols="40">
+</mwc-textarea>
+```
+->
+```
+<oscd-filled-text-field
+  label="Label"
+  type="textarea"
+  rows="2"
+  cols="40">
+</<oscd-filled-text-field>
+```
+
