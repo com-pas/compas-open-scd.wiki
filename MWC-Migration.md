@@ -114,3 +114,21 @@ Attribute `checked` renamed to `selected`. Use `<label>` instead of `<mwc-formfi
 </label>
 ```
 
+## mwc-list
+If you use a clickable list, you need to set `type="button"` on `oscd-list-item` and move the event handler from `mwc-list` to `oscd-list-item`. Note: There is a `request-activation` event on `oscd-list`, but it behaves differently from the `selected` event, e.g. it only triggers when the selection changes.
+```
+<mwc-list 
+  @selected=${(e: SingleSelectedEvent) => { doStuff() }}>
+  <mwc-list-item>Logic Link ${number}</mwc-list-item>
+</mwc-list>
+```
+->
+```
+<oscd-list>
+  <oscd-list-item 
+    type="button" 
+    @click=${(e: Event) => doStuff()}>
+  </oscd-list-item>
+</oscd-list>
+```
+
