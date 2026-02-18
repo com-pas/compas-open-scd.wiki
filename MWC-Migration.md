@@ -119,7 +119,9 @@ If you use a clickable list, you need to set `type="button"` on `oscd-list-item`
 ```
 <mwc-list 
   @selected=${(e: SingleSelectedEvent) => { doStuff() }}>
-  <mwc-list-item>Logic Link ${number}</mwc-list-item>
+  <mwc-list-item>
+    Item 1
+  </mwc-list-item>
 </mwc-list>
 ```
 ->
@@ -128,6 +130,7 @@ If you use a clickable list, you need to set `type="button"` on `oscd-list-item`
   <oscd-list-item 
     type="button" 
     @click=${(e: Event) => doStuff()}>
+    Item 1
   </oscd-list-item>
 </oscd-list>
 ```
