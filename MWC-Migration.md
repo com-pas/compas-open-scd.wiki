@@ -92,7 +92,7 @@ Slot renamed from `meta` to `end`.
   type="textarea"
   rows="2"
   cols="40">
-</<oscd-filled-text-field>
+</oscd-filled-text-field>
 ```
 
 ## mwc-switch
@@ -133,5 +133,18 @@ If you use a clickable list, you need to set `type="button"` on `oscd-list-item`
     Item 1
   </oscd-list-item>
 </oscd-list>
+```
+
+## mwc-fab
+Move icon from attribute to child element.
+```
+<mwc-fab icon="edit" label="Label">
+</mwc-fab>
+```
+->
+```
+<oscd-fab label="Label">
+  <oscd-icon slot="icon">edit</oscd-icon>
+</oscd-fab>
 ```
 
