@@ -1,4 +1,4 @@
-This is an open repository of information on OpenSCD and IEC 61850-6. You are welcome to share your knowledge with the rest of the world at https://github.com/com-pas/compas-open-scd/wiki/Home/_edit 😄 . Welcome aboard!
+This is an open repository of information on CoMPAS front-end and IEC 61850-6. You are welcome to share your knowledge with the rest of the world at https://github.com/com-pas/compas-open-scd/wiki/Home/_edit 😄 . Welcome aboard!
 
 You can find information related to topics like
 
