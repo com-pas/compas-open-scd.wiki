@@ -33,6 +33,12 @@ This plugin is using hashing techniques for the `id` attribute. The hash is depe
 
 > NOTE: When you use other plugins to change the content of a data type element without updating the hash you break with this strategy.
 
+## Remove LNtypes
+Removing LNtypes can be done with this button:
+
+<img width="211" height="67" alt="image" src="https://github.com/user-attachments/assets/ebde5803-cfa9-4a0c-ae92-2acccd347b2c" />
+
+
 ## Settings
 The update strategy can be found here:
 
@@ -42,7 +48,7 @@ Their are 2 possibilities in updating LN's:
 
 <img width="373" height="259" alt="image" src="https://github.com/user-attachments/assets/3486093e-2484-422a-ab8c-d9117ee5de80" />
 
-**Update logical node type**: creates one combined edit set. The existing **LNodeType ID** remains unchanged, while the new content and any necessary cleanup actions are applied as a single update.
+**Update logical node type**: creates one combined edit set. The existing **LNodeType ID** remains unchanged, while the new content and any necessary cleanup actions are applied as a single update. This can be usefull if the LN's with their ID's are reused in other projects, it s
 
 **Swap logical node type**: inserts a new LNodeType with a **newly generated ID**, followed by a separate removal of the old LNodeType and any obsolete derived types. This is therefore a replacement operation rather than an update.
 
