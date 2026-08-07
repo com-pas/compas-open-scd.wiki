@@ -42,11 +42,9 @@ Their are 2 possibilities in updating LN's:
 
 <img width="373" height="259" alt="image" src="https://github.com/user-attachments/assets/3486093e-2484-422a-ab8c-d9117ee5de80" />
 
-Update logical node type
-?
-Swap logical node type
-?
+**Update logical node type**: creates one combined edit set. The existing **LNodeType ID** remains unchanged, while the new content and any necessary cleanup actions are applied as a single update.
 
+**Swap logical node type**: inserts a new LNodeType with a **newly generated ID**, followed by a separate removal of the old LNodeType and any obsolete derived types. This is therefore a replacement operation rather than an update.
 
 
 
