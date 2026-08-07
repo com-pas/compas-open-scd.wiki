@@ -35,9 +35,11 @@ This plugin is using hashing techniques for the `id` attribute. The hash is depe
 
 ## Settings
 The update strategy can be found here:
+
 <img width="284" height="111" alt="image" src="https://github.com/user-attachments/assets/01a15806-acb1-4152-b0b3-e7748c7dc48c" />
 
 Their are 2 possibilities in updating LN's:
+
 <img width="373" height="259" alt="image" src="https://github.com/user-attachments/assets/3486093e-2484-422a-ab8c-d9117ee5de80" />
 
 Update logical node type
